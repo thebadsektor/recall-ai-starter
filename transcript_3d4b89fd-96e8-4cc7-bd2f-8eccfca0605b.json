@@ -1,0 +1,6842 @@
+[
+  {
+    "participant": {
+      "id": 100,
+      "name": "Gerald Villaran",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "tFcxYq79hD1Xsn62gMhBq95_3-PIWjo8UxWo3mLvKuM="
+        }
+      },
+      "is_host": true,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Alrighty",
+        "start_timestamp": {
+          "relative": 17.890676,
+          "absolute": "2025-10-26T05:30:44.614Z"
+        },
+        "end_timestamp": {
+          "relative": 18.370676,
+          "absolute": "2025-10-26T05:30:45.094Z"
+        }
+      },
+      {
+        "text": "it",
+        "start_timestamp": {
+          "relative": 51.450676,
+          "absolute": "2025-10-26T05:31:18.174Z"
+        },
+        "end_timestamp": {
+          "relative": 51.690674,
+          "absolute": "2025-10-26T05:31:18.414Z"
+        }
+      },
+      {
+        "text": "let's",
+        "start_timestamp": {
+          "relative": 77.54067,
+          "absolute": "2025-10-26T05:31:44.264Z"
+        },
+        "end_timestamp": {
+          "relative": 77.82067,
+          "absolute": "2025-10-26T05:31:44.544Z"
+        }
+      },
+      {
+        "text": "kick",
+        "start_timestamp": {
+          "relative": 77.82067,
+          "absolute": "2025-10-26T05:31:44.544Z"
+        },
+        "end_timestamp": {
+          "relative": 78.14067,
+          "absolute": "2025-10-26T05:31:44.864Z"
+        }
+      },
+      {
+        "text": "off",
+        "start_timestamp": {
+          "relative": 78.14067,
+          "absolute": "2025-10-26T05:31:44.864Z"
+        },
+        "end_timestamp": {
+          "relative": 78.50067,
+          "absolute": "2025-10-26T05:31:45.224Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 78.50067,
+          "absolute": "2025-10-26T05:31:45.224Z"
+        },
+        "end_timestamp": {
+          "relative": 78.82067,
+          "absolute": "2025-10-26T05:31:45.544Z"
+        }
+      },
+      {
+        "text": "bi",
+        "start_timestamp": {
+          "relative": 78.82067,
+          "absolute": "2025-10-26T05:31:45.544Z"
+        },
+        "end_timestamp": {
+          "relative": 79.10068,
+          "absolute": "2025-10-26T05:31:45.824Z"
+        }
+      },
+      {
+        "text": "weekly",
+        "start_timestamp": {
+          "relative": 79.10068,
+          "absolute": "2025-10-26T05:31:45.824Z"
+        },
+        "end_timestamp": {
+          "relative": 79.700676,
+          "absolute": "2025-10-26T05:31:46.424Z"
+        }
+      },
+      {
+        "text": "Clarity",
+        "start_timestamp": {
+          "relative": 79.700676,
+          "absolute": "2025-10-26T05:31:46.424Z"
+        },
+        "end_timestamp": {
+          "relative": 80.38068,
+          "absolute": "2025-10-26T05:31:47.104Z"
+        }
+      },
+      {
+        "text": "engine",
+        "start_timestamp": {
+          "relative": 80.38068,
+          "absolute": "2025-10-26T05:31:47.104Z"
+        },
+        "end_timestamp": {
+          "relative": 80.82067,
+          "absolute": "2025-10-26T05:31:47.544Z"
+        }
+      },
+      {
+        "text": "project",
+        "start_timestamp": {
+          "relative": 80.82067,
+          "absolute": "2025-10-26T05:31:47.544Z"
+        },
+        "end_timestamp": {
+          "relative": 81.14067,
+          "absolute": "2025-10-26T05:31:47.864Z"
+        }
+      },
+      {
+        "text": "check",
+        "start_timestamp": {
+          "relative": 81.22067,
+          "absolute": "2025-10-26T05:31:47.944Z"
+        },
+        "end_timestamp": {
+          "relative": 81.660675,
+          "absolute": "2025-10-26T05:31:48.384Z"
+        }
+      },
+      {
+        "text": "in.",
+        "start_timestamp": {
+          "relative": 81.660675,
+          "absolute": "2025-10-26T05:31:48.384Z"
+        },
+        "end_timestamp": {
+          "relative": 82.020676,
+          "absolute": "2025-10-26T05:31:48.744Z"
+        }
+      },
+      {
+        "text": "Our",
+        "start_timestamp": {
+          "relative": 84.18067,
+          "absolute": "2025-10-26T05:31:50.904Z"
+        },
+        "end_timestamp": {
+          "relative": 84.54067,
+          "absolute": "2025-10-26T05:31:51.264Z"
+        }
+      },
+      {
+        "text": "main",
+        "start_timestamp": {
+          "relative": 84.54067,
+          "absolute": "2025-10-26T05:31:51.264Z"
+        },
+        "end_timestamp": {
+          "relative": 84.86067,
+          "absolute": "2025-10-26T05:31:51.584Z"
+        }
+      },
+      {
+        "text": "focus",
+        "start_timestamp": {
+          "relative": 84.86067,
+          "absolute": "2025-10-26T05:31:51.584Z"
+        },
+        "end_timestamp": {
+          "relative": 85.18067,
+          "absolute": "2025-10-26T05:31:51.904Z"
+        }
+      },
+      {
+        "text": "today",
+        "start_timestamp": {
+          "relative": 85.18067,
+          "absolute": "2025-10-26T05:31:51.904Z"
+        },
+        "end_timestamp": {
+          "relative": 85.46068,
+          "absolute": "2025-10-26T05:31:52.184Z"
+        }
+      },
+      {
+        "text": "is",
+        "start_timestamp": {
+          "relative": 85.46068,
+          "absolute": "2025-10-26T05:31:52.184Z"
+        },
+        "end_timestamp": {
+          "relative": 85.660675,
+          "absolute": "2025-10-26T05:31:52.384Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 85.660675,
+          "absolute": "2025-10-26T05:31:52.384Z"
+        },
+        "end_timestamp": {
+          "relative": 85.86067,
+          "absolute": "2025-10-26T05:31:52.584Z"
+        }
+      },
+      {
+        "text": "alpha",
+        "start_timestamp": {
+          "relative": 85.86067,
+          "absolute": "2025-10-26T05:31:52.584Z"
+        },
+        "end_timestamp": {
+          "relative": 86.26067,
+          "absolute": "2025-10-26T05:31:52.984Z"
+        }
+      },
+      {
+        "text": "deployment",
+        "start_timestamp": {
+          "relative": 86.26067,
+          "absolute": "2025-10-26T05:31:52.984Z"
+        },
+        "end_timestamp": {
+          "relative": 86.74068,
+          "absolute": "2025-10-26T05:31:53.464Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 86.74068,
+          "absolute": "2025-10-26T05:31:53.464Z"
+        },
+        "end_timestamp": {
+          "relative": 86.980675,
+          "absolute": "2025-10-26T05:31:53.704Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 86.980675,
+          "absolute": "2025-10-26T05:31:53.704Z"
+        },
+        "end_timestamp": {
+          "relative": 87.18067,
+          "absolute": "2025-10-26T05:31:53.904Z"
+        }
+      },
+      {
+        "text": "preliminary",
+        "start_timestamp": {
+          "relative": 87.18067,
+          "absolute": "2025-10-26T05:31:53.904Z"
+        },
+        "end_timestamp": {
+          "relative": 87.980675,
+          "absolute": "2025-10-26T05:31:54.704Z"
+        }
+      },
+      {
+        "text": "marketing",
+        "start_timestamp": {
+          "relative": 87.980675,
+          "absolute": "2025-10-26T05:31:54.704Z"
+        },
+        "end_timestamp": {
+          "relative": 88.50067,
+          "absolute": "2025-10-26T05:31:55.224Z"
+        }
+      },
+      {
+        "text": "narrative.",
+        "start_timestamp": {
+          "relative": 88.50067,
+          "absolute": "2025-10-26T05:31:55.224Z"
+        },
+        "end_timestamp": {
+          "relative": 89.06068,
+          "absolute": "2025-10-26T05:31:55.784Z"
+        }
+      },
+      {
+        "text": "David,",
+        "start_timestamp": {
+          "relative": 89.86067,
+          "absolute": "2025-10-26T05:31:56.584Z"
+        },
+        "end_timestamp": {
+          "relative": 90.42068,
+          "absolute": "2025-10-26T05:31:57.144Z"
+        }
+      },
+      {
+        "text": "could",
+        "start_timestamp": {
+          "relative": 90.660675,
+          "absolute": "2025-10-26T05:31:57.384Z"
+        },
+        "end_timestamp": {
+          "relative": 90.980675,
+          "absolute": "2025-10-26T05:31:57.704Z"
+        }
+      },
+      {
+        "text": "you",
+        "start_timestamp": {
+          "relative": 90.980675,
+          "absolute": "2025-10-26T05:31:57.704Z"
+        },
+        "end_timestamp": {
+          "relative": 91.18067,
+          "absolute": "2025-10-26T05:31:57.904Z"
+        }
+      },
+      {
+        "text": "start",
+        "start_timestamp": {
+          "relative": 91.18067,
+          "absolute": "2025-10-26T05:31:57.904Z"
+        },
+        "end_timestamp": {
+          "relative": 91.46068,
+          "absolute": "2025-10-26T05:31:58.184Z"
+        }
+      },
+      {
+        "text": "us",
+        "start_timestamp": {
+          "relative": 91.46068,
+          "absolute": "2025-10-26T05:31:58.184Z"
+        },
+        "end_timestamp": {
+          "relative": 91.82067,
+          "absolute": "2025-10-26T05:31:58.544Z"
+        }
+      },
+      {
+        "text": "off",
+        "start_timestamp": {
+          "relative": 91.82067,
+          "absolute": "2025-10-26T05:31:58.544Z"
+        },
+        "end_timestamp": {
+          "relative": 92.18067,
+          "absolute": "2025-10-26T05:31:58.904Z"
+        }
+      },
+      {
+        "text": "with",
+        "start_timestamp": {
+          "relative": 92.340675,
+          "absolute": "2025-10-26T05:31:59.064Z"
+        },
+        "end_timestamp": {
+          "relative": 92.620674,
+          "absolute": "2025-10-26T05:31:59.344Z"
+        }
+      },
+      {
+        "text": "an",
+        "start_timestamp": {
+          "relative": 92.620674,
+          "absolute": "2025-10-26T05:31:59.344Z"
+        },
+        "end_timestamp": {
+          "relative": 92.86067,
+          "absolute": "2025-10-26T05:31:59.584Z"
+        }
+      },
+      {
+        "text": "update",
+        "start_timestamp": {
+          "relative": 92.86067,
+          "absolute": "2025-10-26T05:31:59.584Z"
+        },
+        "end_timestamp": {
+          "relative": 93.42068,
+          "absolute": "2025-10-26T05:32:00.144Z"
+        }
+      },
+      {
+        "text": "on",
+        "start_timestamp": {
+          "relative": 93.42068,
+          "absolute": "2025-10-26T05:32:00.144Z"
+        },
+        "end_timestamp": {
+          "relative": 93.700676,
+          "absolute": "2025-10-26T05:32:00.424Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 93.700676,
+          "absolute": "2025-10-26T05:32:00.424Z"
+        },
+        "end_timestamp": {
+          "relative": 93.90067,
+          "absolute": "2025-10-26T05:32:00.624Z"
+        }
+      },
+      {
+        "text": "backend?",
+        "start_timestamp": {
+          "relative": 93.90067,
+          "absolute": "2025-10-26T05:32:00.624Z"
+        },
+        "end_timestamp": {
+          "relative": 94.42068,
+          "absolute": "2025-10-26T05:32:01.144Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 300,
+      "name": "David",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": null
+        }
+      },
+      "is_host": false,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Good",
+        "start_timestamp": {
+          "relative": 121.230675,
+          "absolute": "2025-10-26T05:32:27.954Z"
+        },
+        "end_timestamp": {
+          "relative": 121.39067,
+          "absolute": "2025-10-26T05:32:28.114Z"
+        }
+      },
+      {
+        "text": "morning.",
+        "start_timestamp": {
+          "relative": 121.39067,
+          "absolute": "2025-10-26T05:32:28.114Z"
+        },
+        "end_timestamp": {
+          "relative": 121.71068,
+          "absolute": "2025-10-26T05:32:28.434Z"
+        }
+      },
+      {
+        "text": "The",
+        "start_timestamp": {
+          "relative": 122.270676,
+          "absolute": "2025-10-26T05:32:28.994Z"
+        },
+        "end_timestamp": {
+          "relative": 122.590675,
+          "absolute": "2025-10-26T05:32:29.314Z"
+        }
+      },
+      {
+        "text": "core",
+        "start_timestamp": {
+          "relative": 122.590675,
+          "absolute": "2025-10-26T05:32:29.314Z"
+        },
+        "end_timestamp": {
+          "relative": 122.950676,
+          "absolute": "2025-10-26T05:32:29.674Z"
+        }
+      },
+      {
+        "text": "models",
+        "start_timestamp": {
+          "relative": 122.950676,
+          "absolute": "2025-10-26T05:32:29.674Z"
+        },
+        "end_timestamp": {
+          "relative": 123.39067,
+          "absolute": "2025-10-26T05:32:30.114Z"
+        }
+      },
+      {
+        "text": "performance",
+        "start_timestamp": {
+          "relative": 123.39067,
+          "absolute": "2025-10-26T05:32:30.114Z"
+        },
+        "end_timestamp": {
+          "relative": 123.79067,
+          "absolute": "2025-10-26T05:32:30.514Z"
+        }
+      },
+      {
+        "text": "metrics",
+        "start_timestamp": {
+          "relative": 123.950676,
+          "absolute": "2025-10-26T05:32:30.674Z"
+        },
+        "end_timestamp": {
+          "relative": 124.590675,
+          "absolute": "2025-10-26T05:32:31.314Z"
+        }
+      },
+      {
+        "text": "are",
+        "start_timestamp": {
+          "relative": 124.590675,
+          "absolute": "2025-10-26T05:32:31.314Z"
+        },
+        "end_timestamp": {
+          "relative": 124.910675,
+          "absolute": "2025-10-26T05:32:31.634Z"
+        }
+      },
+      {
+        "text": "actually",
+        "start_timestamp": {
+          "relative": 124.99068,
+          "absolute": "2025-10-26T05:32:31.714Z"
+        },
+        "end_timestamp": {
+          "relative": 125.39067,
+          "absolute": "2025-10-26T05:32:32.114Z"
+        }
+      },
+      {
+        "text": "fantastic.",
+        "start_timestamp": {
+          "relative": 126.11067,
+          "absolute": "2025-10-26T05:32:32.834Z"
+        },
+        "end_timestamp": {
+          "relative": 126.910675,
+          "absolute": "2025-10-26T05:32:33.634Z"
+        }
+      },
+      {
+        "text": "We're",
+        "start_timestamp": {
+          "relative": 126.910675,
+          "absolute": "2025-10-26T05:32:33.634Z"
+        },
+        "end_timestamp": {
+          "relative": 127.35068,
+          "absolute": "2025-10-26T05:32:34.074Z"
+        }
+      },
+      {
+        "text": "seeing",
+        "start_timestamp": {
+          "relative": 127.35068,
+          "absolute": "2025-10-26T05:32:34.074Z"
+        },
+        "end_timestamp": {
+          "relative": 127.63068,
+          "absolute": "2025-10-26T05:32:34.354Z"
+        }
+      },
+      {
+        "text": "an",
+        "start_timestamp": {
+          "relative": 127.63068,
+          "absolute": "2025-10-26T05:32:34.354Z"
+        },
+        "end_timestamp": {
+          "relative": 127.910675,
+          "absolute": "2025-10-26T05:32:34.634Z"
+        }
+      },
+      {
+        "text": "8%",
+        "start_timestamp": {
+          "relative": 127.910675,
+          "absolute": "2025-10-26T05:32:34.634Z"
+        },
+        "end_timestamp": {
+          "relative": 128.59067,
+          "absolute": "2025-10-26T05:32:35.314Z"
+        }
+      },
+      {
+        "text": "increase",
+        "start_timestamp": {
+          "relative": 128.67067,
+          "absolute": "2025-10-26T05:32:35.394Z"
+        },
+        "end_timestamp": {
+          "relative": 129.07068,
+          "absolute": "2025-10-26T05:32:35.794Z"
+        }
+      },
+      {
+        "text": "in",
+        "start_timestamp": {
+          "relative": 129.31067,
+          "absolute": "2025-10-26T05:32:36.034Z"
+        },
+        "end_timestamp": {
+          "relative": 129.63068,
+          "absolute": "2025-10-26T05:32:36.354Z"
+        }
+      },
+      {
+        "text": "precision",
+        "start_timestamp": {
+          "relative": 129.63068,
+          "absolute": "2025-10-26T05:32:36.354Z"
+        },
+        "end_timestamp": {
+          "relative": 130.27068,
+          "absolute": "2025-10-26T05:32:36.994Z"
+        }
+      },
+      {
+        "text": "over",
+        "start_timestamp": {
+          "relative": 130.35068,
+          "absolute": "2025-10-26T05:32:37.074Z"
+        },
+        "end_timestamp": {
+          "relative": 130.71068,
+          "absolute": "2025-10-26T05:32:37.434Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 130.71068,
+          "absolute": "2025-10-26T05:32:37.434Z"
+        },
+        "end_timestamp": {
+          "relative": 130.99068,
+          "absolute": "2025-10-26T05:32:37.714Z"
+        }
+      },
+      {
+        "text": "baseline.",
+        "start_timestamp": {
+          "relative": 130.99068,
+          "absolute": "2025-10-26T05:32:37.714Z"
+        },
+        "end_timestamp": {
+          "relative": 131.63068,
+          "absolute": "2025-10-26T05:32:38.354Z"
+        }
+      },
+      {
+        "text": "However,",
+        "start_timestamp": {
+          "relative": 132.49068,
+          "absolute": "2025-10-26T05:32:39.214Z"
+        },
+        "end_timestamp": {
+          "relative": 132.73067,
+          "absolute": "2025-10-26T05:32:39.454Z"
+        }
+      },
+      {
+        "text": "I",
+        "start_timestamp": {
+          "relative": 132.81067,
+          "absolute": "2025-10-26T05:32:39.534Z"
+        },
+        "end_timestamp": {
+          "relative": 133.17067,
+          "absolute": "2025-10-26T05:32:39.894Z"
+        }
+      },
+      {
+        "text": "have",
+        "start_timestamp": {
+          "relative": 133.17067,
+          "absolute": "2025-10-26T05:32:39.894Z"
+        },
+        "end_timestamp": {
+          "relative": 133.53067,
+          "absolute": "2025-10-26T05:32:40.254Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 133.61067,
+          "absolute": "2025-10-26T05:32:40.334Z"
+        },
+        "end_timestamp": {
+          "relative": 133.93068,
+          "absolute": "2025-10-26T05:32:40.654Z"
+        }
+      },
+      {
+        "text": "slight",
+        "start_timestamp": {
+          "relative": 133.93068,
+          "absolute": "2025-10-26T05:32:40.654Z"
+        },
+        "end_timestamp": {
+          "relative": 134.29068,
+          "absolute": "2025-10-26T05:32:41.014Z"
+        }
+      },
+      {
+        "text": "concern",
+        "start_timestamp": {
+          "relative": 134.29068,
+          "absolute": "2025-10-26T05:32:41.014Z"
+        },
+        "end_timestamp": {
+          "relative": 134.65068,
+          "absolute": "2025-10-26T05:32:41.374Z"
+        }
+      },
+      {
+        "text": "about",
+        "start_timestamp": {
+          "relative": 134.81067,
+          "absolute": "2025-10-26T05:32:41.534Z"
+        },
+        "end_timestamp": {
+          "relative": 135.13068,
+          "absolute": "2025-10-26T05:32:41.854Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 135.13068,
+          "absolute": "2025-10-26T05:32:41.854Z"
+        },
+        "end_timestamp": {
+          "relative": 135.37068,
+          "absolute": "2025-10-26T05:32:42.094Z"
+        }
+      },
+      {
+        "text": "server",
+        "start_timestamp": {
+          "relative": 135.37068,
+          "absolute": "2025-10-26T05:32:42.094Z"
+        },
+        "end_timestamp": {
+          "relative": 135.89067,
+          "absolute": "2025-10-26T05:32:42.614Z"
+        }
+      },
+      {
+        "text": "deployment.",
+        "start_timestamp": {
+          "relative": 135.89067,
+          "absolute": "2025-10-26T05:32:42.614Z"
+        },
+        "end_timestamp": {
+          "relative": 136.65068,
+          "absolute": "2025-10-26T05:32:43.374Z"
+        }
+      },
+      {
+        "text": "Integrating",
+        "start_timestamp": {
+          "relative": 137.21068,
+          "absolute": "2025-10-26T05:32:43.934Z"
+        },
+        "end_timestamp": {
+          "relative": 137.85068,
+          "absolute": "2025-10-26T05:32:44.574Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 137.85068,
+          "absolute": "2025-10-26T05:32:44.574Z"
+        },
+        "end_timestamp": {
+          "relative": 138.05067,
+          "absolute": "2025-10-26T05:32:44.774Z"
+        }
+      },
+      {
+        "text": "new",
+        "start_timestamp": {
+          "relative": 138.05067,
+          "absolute": "2025-10-26T05:32:44.774Z"
+        },
+        "end_timestamp": {
+          "relative": 138.25067,
+          "absolute": "2025-10-26T05:32:44.974Z"
+        }
+      },
+      {
+        "text": "Kubernetes",
+        "start_timestamp": {
+          "relative": 138.25067,
+          "absolute": "2025-10-26T05:32:44.974Z"
+        },
+        "end_timestamp": {
+          "relative": 138.97067,
+          "absolute": "2025-10-26T05:32:45.694Z"
+        }
+      },
+      {
+        "text": "clusters",
+        "start_timestamp": {
+          "relative": 139.05067,
+          "absolute": "2025-10-26T05:32:45.774Z"
+        },
+        "end_timestamp": {
+          "relative": 139.65068,
+          "absolute": "2025-10-26T05:32:46.374Z"
+        }
+      },
+      {
+        "text": "is",
+        "start_timestamp": {
+          "relative": 139.65068,
+          "absolute": "2025-10-26T05:32:46.374Z"
+        },
+        "end_timestamp": {
+          "relative": 139.93068,
+          "absolute": "2025-10-26T05:32:46.654Z"
+        }
+      },
+      {
+        "text": "taking",
+        "start_timestamp": {
+          "relative": 139.93068,
+          "absolute": "2025-10-26T05:32:46.654Z"
+        },
+        "end_timestamp": {
+          "relative": 140.25067,
+          "absolute": "2025-10-26T05:32:46.974Z"
+        }
+      },
+      {
+        "text": "longer",
+        "start_timestamp": {
+          "relative": 140.33067,
+          "absolute": "2025-10-26T05:32:47.054Z"
+        },
+        "end_timestamp": {
+          "relative": 140.77068,
+          "absolute": "2025-10-26T05:32:47.494Z"
+        }
+      },
+      {
+        "text": "than",
+        "start_timestamp": {
+          "relative": 140.77068,
+          "absolute": "2025-10-26T05:32:47.494Z"
+        },
+        "end_timestamp": {
+          "relative": 140.97067,
+          "absolute": "2025-10-26T05:32:47.694Z"
+        }
+      },
+      {
+        "text": "we",
+        "start_timestamp": {
+          "relative": 140.97067,
+          "absolute": "2025-10-26T05:32:47.694Z"
+        },
+        "end_timestamp": {
+          "relative": 141.17067,
+          "absolute": "2025-10-26T05:32:47.894Z"
+        }
+      },
+      {
+        "text": "budgeted.",
+        "start_timestamp": {
+          "relative": 141.17067,
+          "absolute": "2025-10-26T05:32:47.894Z"
+        },
+        "end_timestamp": {
+          "relative": 141.85068,
+          "absolute": "2025-10-26T05:32:48.574Z"
+        }
+      },
+      {
+        "text": "I've",
+        "start_timestamp": {
+          "relative": 142.33067,
+          "absolute": "2025-10-26T05:32:49.054Z"
+        },
+        "end_timestamp": {
+          "relative": 142.69067,
+          "absolute": "2025-10-26T05:32:49.414Z"
+        }
+      },
+      {
+        "text": "reallocated",
+        "start_timestamp": {
+          "relative": 142.69067,
+          "absolute": "2025-10-26T05:32:49.414Z"
+        },
+        "end_timestamp": {
+          "relative": 143.45067,
+          "absolute": "2025-10-26T05:32:50.174Z"
+        }
+      },
+      {
+        "text": "John",
+        "start_timestamp": {
+          "relative": 143.45067,
+          "absolute": "2025-10-26T05:32:50.174Z"
+        },
+        "end_timestamp": {
+          "relative": 143.77068,
+          "absolute": "2025-10-26T05:32:50.494Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 143.77068,
+          "absolute": "2025-10-26T05:32:50.494Z"
+        },
+        "end_timestamp": {
+          "relative": 144.05067,
+          "absolute": "2025-10-26T05:32:50.774Z"
+        }
+      },
+      {
+        "text": "Maria",
+        "start_timestamp": {
+          "relative": 144.05067,
+          "absolute": "2025-10-26T05:32:50.774Z"
+        },
+        "end_timestamp": {
+          "relative": 144.57068,
+          "absolute": "2025-10-26T05:32:51.294Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 144.57068,
+          "absolute": "2025-10-26T05:32:51.294Z"
+        },
+        "end_timestamp": {
+          "relative": 144.89067,
+          "absolute": "2025-10-26T05:32:51.614Z"
+        }
+      },
+      {
+        "text": "focus",
+        "start_timestamp": {
+          "relative": 144.89067,
+          "absolute": "2025-10-26T05:32:51.614Z"
+        },
+        "end_timestamp": {
+          "relative": 145.21068,
+          "absolute": "2025-10-26T05:32:51.934Z"
+        }
+      },
+      {
+        "text": "purely",
+        "start_timestamp": {
+          "relative": 145.21068,
+          "absolute": "2025-10-26T05:32:51.934Z"
+        },
+        "end_timestamp": {
+          "relative": 145.73067,
+          "absolute": "2025-10-26T05:32:52.454Z"
+        }
+      },
+      {
+        "text": "on",
+        "start_timestamp": {
+          "relative": 145.73067,
+          "absolute": "2025-10-26T05:32:52.454Z"
+        },
+        "end_timestamp": {
+          "relative": 146.01068,
+          "absolute": "2025-10-26T05:32:52.734Z"
+        }
+      },
+      {
+        "text": "this,",
+        "start_timestamp": {
+          "relative": 146.01068,
+          "absolute": "2025-10-26T05:32:52.734Z"
+        },
+        "end_timestamp": {
+          "relative": 146.33067,
+          "absolute": "2025-10-26T05:32:53.054Z"
+        }
+      },
+      {
+        "text": "but",
+        "start_timestamp": {
+          "relative": 147.53067,
+          "absolute": "2025-10-26T05:32:54.254Z"
+        },
+        "end_timestamp": {
+          "relative": 147.80968,
+          "absolute": "2025-10-26T05:32:54.533Z"
+        }
+      },
+      {
+        "text": "it",
+        "start_timestamp": {
+          "relative": 147.80968,
+          "absolute": "2025-10-26T05:32:54.533Z"
+        },
+        "end_timestamp": {
+          "relative": 147.96968,
+          "absolute": "2025-10-26T05:32:54.693Z"
+        }
+      },
+      {
+        "text": "puts",
+        "start_timestamp": {
+          "relative": 147.96968,
+          "absolute": "2025-10-26T05:32:54.693Z"
+        },
+        "end_timestamp": {
+          "relative": 148.25067,
+          "absolute": "2025-10-26T05:32:54.974Z"
+        }
+      },
+      {
+        "text": "our",
+        "start_timestamp": {
+          "relative": 148.25067,
+          "absolute": "2025-10-26T05:32:54.974Z"
+        },
+        "end_timestamp": {
+          "relative": 148.49068,
+          "absolute": "2025-10-26T05:32:55.214Z"
+        }
+      },
+      {
+        "text": "November",
+        "start_timestamp": {
+          "relative": 148.49068,
+          "absolute": "2025-10-26T05:32:55.214Z"
+        },
+        "end_timestamp": {
+          "relative": 149.09067,
+          "absolute": "2025-10-26T05:32:55.814Z"
+        }
+      },
+      {
+        "text": "15th",
+        "start_timestamp": {
+          "relative": 149.09067,
+          "absolute": "2025-10-26T05:32:55.814Z"
+        },
+        "end_timestamp": {
+          "relative": 149.69067,
+          "absolute": "2025-10-26T05:32:56.414Z"
+        }
+      },
+      {
+        "text": "target",
+        "start_timestamp": {
+          "relative": 149.85068,
+          "absolute": "2025-10-26T05:32:56.574Z"
+        },
+        "end_timestamp": {
+          "relative": 150.25067,
+          "absolute": "2025-10-26T05:32:56.974Z"
+        }
+      },
+      {
+        "text": "date",
+        "start_timestamp": {
+          "relative": 150.49068,
+          "absolute": "2025-10-26T05:32:57.214Z"
+        },
+        "end_timestamp": {
+          "relative": 150.97067,
+          "absolute": "2025-10-26T05:32:57.694Z"
+        }
+      },
+      {
+        "text": "at",
+        "start_timestamp": {
+          "relative": 151.37068,
+          "absolute": "2025-10-26T05:32:58.094Z"
+        },
+        "end_timestamp": {
+          "relative": 151.69067,
+          "absolute": "2025-10-26T05:32:58.414Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 151.69067,
+          "absolute": "2025-10-26T05:32:58.414Z"
+        },
+        "end_timestamp": {
+          "relative": 151.89067,
+          "absolute": "2025-10-26T05:32:58.614Z"
+        }
+      },
+      {
+        "text": "high",
+        "start_timestamp": {
+          "relative": 151.89067,
+          "absolute": "2025-10-26T05:32:58.614Z"
+        },
+        "end_timestamp": {
+          "relative": 152.13068,
+          "absolute": "2025-10-26T05:32:58.854Z"
+        }
+      },
+      {
+        "text": "risk.",
+        "start_timestamp": {
+          "relative": 152.13068,
+          "absolute": "2025-10-26T05:32:58.854Z"
+        },
+        "end_timestamp": {
+          "relative": 152.49068,
+          "absolute": "2025-10-26T05:32:59.214Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Gerald Villaran",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "tFcxYq79hD1Xsn62gMhBq95_3-PIWjo8UxWo3mLvKuM="
+        }
+      },
+      "is_host": true,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "High",
+        "start_timestamp": {
+          "relative": 167.78067,
+          "absolute": "2025-10-26T05:33:14.504Z"
+        },
+        "end_timestamp": {
+          "relative": 167.98067,
+          "absolute": "2025-10-26T05:33:14.704Z"
+        }
+      },
+      {
+        "text": "risk",
+        "start_timestamp": {
+          "relative": 167.98067,
+          "absolute": "2025-10-26T05:33:14.704Z"
+        },
+        "end_timestamp": {
+          "relative": 168.34067,
+          "absolute": "2025-10-26T05:33:15.064Z"
+        }
+      },
+      {
+        "text": "is",
+        "start_timestamp": {
+          "relative": 168.42067,
+          "absolute": "2025-10-26T05:33:15.144Z"
+        },
+        "end_timestamp": {
+          "relative": 168.78067,
+          "absolute": "2025-10-26T05:33:15.504Z"
+        }
+      },
+      {
+        "text": "not",
+        "start_timestamp": {
+          "relative": 168.78067,
+          "absolute": "2025-10-26T05:33:15.504Z"
+        },
+        "end_timestamp": {
+          "relative": 169.06067,
+          "absolute": "2025-10-26T05:33:15.784Z"
+        }
+      },
+      {
+        "text": "what",
+        "start_timestamp": {
+          "relative": 169.06067,
+          "absolute": "2025-10-26T05:33:15.784Z"
+        },
+        "end_timestamp": {
+          "relative": 169.26068,
+          "absolute": "2025-10-26T05:33:15.984Z"
+        }
+      },
+      {
+        "text": "I",
+        "start_timestamp": {
+          "relative": 169.26068,
+          "absolute": "2025-10-26T05:33:15.984Z"
+        },
+        "end_timestamp": {
+          "relative": 169.46068,
+          "absolute": "2025-10-26T05:33:16.184Z"
+        }
+      },
+      {
+        "text": "wanted",
+        "start_timestamp": {
+          "relative": 169.46068,
+          "absolute": "2025-10-26T05:33:16.184Z"
+        },
+        "end_timestamp": {
+          "relative": 169.90068,
+          "absolute": "2025-10-26T05:33:16.624Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 169.90068,
+          "absolute": "2025-10-26T05:33:16.624Z"
+        },
+        "end_timestamp": {
+          "relative": 170.10068,
+          "absolute": "2025-10-26T05:33:16.824Z"
+        }
+      },
+      {
+        "text": "hear.",
+        "start_timestamp": {
+          "relative": 170.10068,
+          "absolute": "2025-10-26T05:33:16.824Z"
+        },
+        "end_timestamp": {
+          "relative": 170.42067,
+          "absolute": "2025-10-26T05:33:17.144Z"
+        }
+      },
+      {
+        "text": "What's",
+        "start_timestamp": {
+          "relative": 171.30067,
+          "absolute": "2025-10-26T05:33:18.024Z"
+        },
+        "end_timestamp": {
+          "relative": 171.74068,
+          "absolute": "2025-10-26T05:33:18.464Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 171.74068,
+          "absolute": "2025-10-26T05:33:18.464Z"
+        },
+        "end_timestamp": {
+          "relative": 172.02068,
+          "absolute": "2025-10-26T05:33:18.744Z"
+        }
+      },
+      {
+        "text": "realistic",
+        "start_timestamp": {
+          "relative": 172.10068,
+          "absolute": "2025-10-26T05:33:18.824Z"
+        },
+        "end_timestamp": {
+          "relative": 172.98067,
+          "absolute": "2025-10-26T05:33:19.704Z"
+        }
+      },
+      {
+        "text": "worst",
+        "start_timestamp": {
+          "relative": 173.13968,
+          "absolute": "2025-10-26T05:33:19.863Z"
+        },
+        "end_timestamp": {
+          "relative": 173.57968,
+          "absolute": "2025-10-26T05:33:20.303Z"
+        }
+      },
+      {
+        "text": "case",
+        "start_timestamp": {
+          "relative": 173.57968,
+          "absolute": "2025-10-26T05:33:20.303Z"
+        },
+        "end_timestamp": {
+          "relative": 173.90068,
+          "absolute": "2025-10-26T05:33:20.624Z"
+        }
+      },
+      {
+        "text": "delay?",
+        "start_timestamp": {
+          "relative": 173.90068,
+          "absolute": "2025-10-26T05:33:20.624Z"
+        },
+        "end_timestamp": {
+          "relative": 174.42067,
+          "absolute": "2025-10-26T05:33:21.144Z"
+        }
+      },
+      {
+        "text": "We",
+        "start_timestamp": {
+          "relative": 174.90068,
+          "absolute": "2025-10-26T05:33:21.624Z"
+        },
+        "end_timestamp": {
+          "relative": 175.18068,
+          "absolute": "2025-10-26T05:33:21.904Z"
+        }
+      },
+      {
+        "text": "need",
+        "start_timestamp": {
+          "relative": 175.18068,
+          "absolute": "2025-10-26T05:33:21.904Z"
+        },
+        "end_timestamp": {
+          "relative": 175.34067,
+          "absolute": "2025-10-26T05:33:22.064Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 175.34067,
+          "absolute": "2025-10-26T05:33:22.064Z"
+        },
+        "end_timestamp": {
+          "relative": 175.50067,
+          "absolute": "2025-10-26T05:33:22.224Z"
+        }
+      },
+      {
+        "text": "get",
+        "start_timestamp": {
+          "relative": 175.50067,
+          "absolute": "2025-10-26T05:33:22.224Z"
+        },
+        "end_timestamp": {
+          "relative": 175.70067,
+          "absolute": "2025-10-26T05:33:22.424Z"
+        }
+      },
+      {
+        "text": "this",
+        "start_timestamp": {
+          "relative": 175.70067,
+          "absolute": "2025-10-26T05:33:22.424Z"
+        },
+        "end_timestamp": {
+          "relative": 175.94067,
+          "absolute": "2025-10-26T05:33:22.664Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 175.94067,
+          "absolute": "2025-10-26T05:33:22.664Z"
+        },
+        "end_timestamp": {
+          "relative": 176.14067,
+          "absolute": "2025-10-26T05:33:22.864Z"
+        }
+      },
+      {
+        "text": "our",
+        "start_timestamp": {
+          "relative": 176.14067,
+          "absolute": "2025-10-26T05:33:22.864Z"
+        },
+        "end_timestamp": {
+          "relative": 176.38068,
+          "absolute": "2025-10-26T05:33:23.104Z"
+        }
+      },
+      {
+        "text": "early",
+        "start_timestamp": {
+          "relative": 176.38068,
+          "absolute": "2025-10-26T05:33:23.104Z"
+        },
+        "end_timestamp": {
+          "relative": 176.70067,
+          "absolute": "2025-10-26T05:33:23.424Z"
+        }
+      },
+      {
+        "text": "access",
+        "start_timestamp": {
+          "relative": 176.70067,
+          "absolute": "2025-10-26T05:33:23.424Z"
+        },
+        "end_timestamp": {
+          "relative": 177.06067,
+          "absolute": "2025-10-26T05:33:23.784Z"
+        }
+      },
+      {
+        "text": "partners",
+        "start_timestamp": {
+          "relative": 177.22067,
+          "absolute": "2025-10-26T05:33:23.944Z"
+        },
+        "end_timestamp": {
+          "relative": 177.78067,
+          "absolute": "2025-10-26T05:33:24.504Z"
+        }
+      },
+      {
+        "text": "by",
+        "start_timestamp": {
+          "relative": 177.78067,
+          "absolute": "2025-10-26T05:33:24.504Z"
+        },
+        "end_timestamp": {
+          "relative": 178.06067,
+          "absolute": "2025-10-26T05:33:24.784Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 178.06067,
+          "absolute": "2025-10-26T05:33:24.784Z"
+        },
+        "end_timestamp": {
+          "relative": 178.22067,
+          "absolute": "2025-10-26T05:33:24.944Z"
+        }
+      },
+      {
+        "text": "end",
+        "start_timestamp": {
+          "relative": 178.22067,
+          "absolute": "2025-10-26T05:33:24.944Z"
+        },
+        "end_timestamp": {
+          "relative": 178.42067,
+          "absolute": "2025-10-26T05:33:25.144Z"
+        }
+      },
+      {
+        "text": "of",
+        "start_timestamp": {
+          "relative": 178.42067,
+          "absolute": "2025-10-26T05:33:25.144Z"
+        },
+        "end_timestamp": {
+          "relative": 178.58067,
+          "absolute": "2025-10-26T05:33:25.304Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 178.58067,
+          "absolute": "2025-10-26T05:33:25.304Z"
+        },
+        "end_timestamp": {
+          "relative": 178.74068,
+          "absolute": "2025-10-26T05:33:25.464Z"
+        }
+      },
+      {
+        "text": "year,",
+        "start_timestamp": {
+          "relative": 178.74068,
+          "absolute": "2025-10-26T05:33:25.464Z"
+        },
+        "end_timestamp": {
+          "relative": 179.06067,
+          "absolute": "2025-10-26T05:33:25.784Z"
+        }
+      },
+      {
+        "text": "ideally",
+        "start_timestamp": {
+          "relative": 179.86067,
+          "absolute": "2025-10-26T05:33:26.584Z"
+        },
+        "end_timestamp": {
+          "relative": 180.38068,
+          "absolute": "2025-10-26T05:33:27.104Z"
+        }
+      },
+      {
+        "text": "before",
+        "start_timestamp": {
+          "relative": 180.38068,
+          "absolute": "2025-10-26T05:33:27.104Z"
+        },
+        "end_timestamp": {
+          "relative": 180.70067,
+          "absolute": "2025-10-26T05:33:27.424Z"
+        }
+      },
+      {
+        "text": "December.",
+        "start_timestamp": {
+          "relative": 180.70067,
+          "absolute": "2025-10-26T05:33:27.424Z"
+        },
+        "end_timestamp": {
+          "relative": 181.22067,
+          "absolute": "2025-10-26T05:33:27.944Z"
+        }
+      },
+      {
+        "text": "Tenth.",
+        "start_timestamp": {
+          "relative": 181.67368,
+          "absolute": "2025-10-26T05:33:28.397Z"
+        },
+        "end_timestamp": {
+          "relative": 182.07367,
+          "absolute": "2025-10-26T05:33:28.797Z"
+        }
+      },
+      {
+        "text": "Can",
+        "start_timestamp": {
+          "relative": 182.87367,
+          "absolute": "2025-10-26T05:33:29.597Z"
+        },
+        "end_timestamp": {
+          "relative": 183.15367,
+          "absolute": "2025-10-26T05:33:29.877Z"
+        }
+      },
+      {
+        "text": "we",
+        "start_timestamp": {
+          "relative": 183.15367,
+          "absolute": "2025-10-26T05:33:29.877Z"
+        },
+        "end_timestamp": {
+          "relative": 183.35367,
+          "absolute": "2025-10-26T05:33:30.077Z"
+        }
+      },
+      {
+        "text": "possibly",
+        "start_timestamp": {
+          "relative": 183.35367,
+          "absolute": "2025-10-26T05:33:30.077Z"
+        },
+        "end_timestamp": {
+          "relative": 183.87367,
+          "absolute": "2025-10-26T05:33:30.597Z"
+        }
+      },
+      {
+        "text": "outsource",
+        "start_timestamp": {
+          "relative": 183.87367,
+          "absolute": "2025-10-26T05:33:30.597Z"
+        },
+        "end_timestamp": {
+          "relative": 184.47368,
+          "absolute": "2025-10-26T05:33:31.197Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 184.47368,
+          "absolute": "2025-10-26T05:33:31.197Z"
+        },
+        "end_timestamp": {
+          "relative": 184.67368,
+          "absolute": "2025-10-26T05:33:31.397Z"
+        }
+      },
+      {
+        "text": "remaining",
+        "start_timestamp": {
+          "relative": 184.67368,
+          "absolute": "2025-10-26T05:33:31.397Z"
+        },
+        "end_timestamp": {
+          "relative": 185.11368,
+          "absolute": "2025-10-26T05:33:31.837Z"
+        }
+      },
+      {
+        "text": "CICD",
+        "start_timestamp": {
+          "relative": 185.11368,
+          "absolute": "2025-10-26T05:33:31.837Z"
+        },
+        "end_timestamp": {
+          "relative": 185.91368,
+          "absolute": "2025-10-26T05:33:32.637Z"
+        }
+      },
+      {
+        "text": "work",
+        "start_timestamp": {
+          "relative": 185.91368,
+          "absolute": "2025-10-26T05:33:32.637Z"
+        },
+        "end_timestamp": {
+          "relative": 186.23367,
+          "absolute": "2025-10-26T05:33:32.957Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 186.23367,
+          "absolute": "2025-10-26T05:33:32.957Z"
+        },
+        "end_timestamp": {
+          "relative": 186.47368,
+          "absolute": "2025-10-26T05:33:33.197Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 186.47368,
+          "absolute": "2025-10-26T05:33:33.197Z"
+        },
+        "end_timestamp": {
+          "relative": 186.59367,
+          "absolute": "2025-10-26T05:33:33.317Z"
+        }
+      },
+      {
+        "text": "third",
+        "start_timestamp": {
+          "relative": 186.59367,
+          "absolute": "2025-10-26T05:33:33.317Z"
+        },
+        "end_timestamp": {
+          "relative": 186.87367,
+          "absolute": "2025-10-26T05:33:33.597Z"
+        }
+      },
+      {
+        "text": "party",
+        "start_timestamp": {
+          "relative": 186.87367,
+          "absolute": "2025-10-26T05:33:33.597Z"
+        },
+        "end_timestamp": {
+          "relative": 187.27368,
+          "absolute": "2025-10-26T05:33:33.997Z"
+        }
+      },
+      {
+        "text": "contractor",
+        "start_timestamp": {
+          "relative": 187.27368,
+          "absolute": "2025-10-26T05:33:33.997Z"
+        },
+        "end_timestamp": {
+          "relative": 187.95367,
+          "absolute": "2025-10-26T05:33:34.677Z"
+        }
+      },
+      {
+        "text": "for",
+        "start_timestamp": {
+          "relative": 187.95367,
+          "absolute": "2025-10-26T05:33:34.677Z"
+        },
+        "end_timestamp": {
+          "relative": 188.11368,
+          "absolute": "2025-10-26T05:33:34.837Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 188.11368,
+          "absolute": "2025-10-26T05:33:34.837Z"
+        },
+        "end_timestamp": {
+          "relative": 188.27368,
+          "absolute": "2025-10-26T05:33:34.997Z"
+        }
+      },
+      {
+        "text": "quick",
+        "start_timestamp": {
+          "relative": 188.27368,
+          "absolute": "2025-10-26T05:33:34.997Z"
+        },
+        "end_timestamp": {
+          "relative": 188.51367,
+          "absolute": "2025-10-26T05:33:35.237Z"
+        }
+      },
+      {
+        "text": "push?",
+        "start_timestamp": {
+          "relative": 188.51367,
+          "absolute": "2025-10-26T05:33:35.237Z"
+        },
+        "end_timestamp": {
+          "relative": 188.95367,
+          "absolute": "2025-10-26T05:33:35.677Z"
+        }
+      },
+      {
+        "text": "What's",
+        "start_timestamp": {
+          "relative": 189.59367,
+          "absolute": "2025-10-26T05:33:36.317Z"
+        },
+        "end_timestamp": {
+          "relative": 189.99367,
+          "absolute": "2025-10-26T05:33:36.717Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 189.99367,
+          "absolute": "2025-10-26T05:33:36.717Z"
+        },
+        "end_timestamp": {
+          "relative": 190.11368,
+          "absolute": "2025-10-26T05:33:36.837Z"
+        }
+      },
+      {
+        "text": "bottleneck",
+        "start_timestamp": {
+          "relative": 190.11368,
+          "absolute": "2025-10-26T05:33:36.837Z"
+        },
+        "end_timestamp": {
+          "relative": 190.71367,
+          "absolute": "2025-10-26T05:33:37.437Z"
+        }
+      },
+      {
+        "text": "exactly?",
+        "start_timestamp": {
+          "relative": 190.71367,
+          "absolute": "2025-10-26T05:33:37.437Z"
+        },
+        "end_timestamp": {
+          "relative": 191.35367,
+          "absolute": "2025-10-26T05:33:38.077Z"
+        }
+      },
+      {
+        "text": "Is",
+        "start_timestamp": {
+          "relative": 191.51367,
+          "absolute": "2025-10-26T05:33:38.237Z"
+        },
+        "end_timestamp": {
+          "relative": 191.79367,
+          "absolute": "2025-10-26T05:33:38.517Z"
+        }
+      },
+      {
+        "text": "it",
+        "start_timestamp": {
+          "relative": 191.79367,
+          "absolute": "2025-10-26T05:33:38.517Z"
+        },
+        "end_timestamp": {
+          "relative": 191.99367,
+          "absolute": "2025-10-26T05:33:38.717Z"
+        }
+      },
+      {
+        "text": "purely",
+        "start_timestamp": {
+          "relative": 191.99367,
+          "absolute": "2025-10-26T05:33:38.717Z"
+        },
+        "end_timestamp": {
+          "relative": 192.43367,
+          "absolute": "2025-10-26T05:33:39.157Z"
+        }
+      },
+      {
+        "text": "configuration?",
+        "start_timestamp": {
+          "relative": 192.43367,
+          "absolute": "2025-10-26T05:33:39.157Z"
+        },
+        "end_timestamp": {
+          "relative": 193.35367,
+          "absolute": "2025-10-26T05:33:40.077Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 300,
+      "name": "David",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": null
+        }
+      },
+      "is_host": false,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "It's",
+        "start_timestamp": {
+          "relative": 213.12367,
+          "absolute": "2025-10-26T05:33:59.847Z"
+        },
+        "end_timestamp": {
+          "relative": 213.40367,
+          "absolute": "2025-10-26T05:34:00.127Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 213.40367,
+          "absolute": "2025-10-26T05:34:00.127Z"
+        },
+        "end_timestamp": {
+          "relative": 213.56367,
+          "absolute": "2025-10-26T05:34:00.287Z"
+        }
+      },
+      {
+        "text": "data",
+        "start_timestamp": {
+          "relative": 213.56367,
+          "absolute": "2025-10-26T05:34:00.287Z"
+        },
+        "end_timestamp": {
+          "relative": 213.84367,
+          "absolute": "2025-10-26T05:34:00.567Z"
+        }
+      },
+      {
+        "text": "pipeline",
+        "start_timestamp": {
+          "relative": 213.84367,
+          "absolute": "2025-10-26T05:34:00.567Z"
+        },
+        "end_timestamp": {
+          "relative": 214.48367,
+          "absolute": "2025-10-26T05:34:01.207Z"
+        }
+      },
+      {
+        "text": "validation",
+        "start_timestamp": {
+          "relative": 214.48367,
+          "absolute": "2025-10-26T05:34:01.207Z"
+        },
+        "end_timestamp": {
+          "relative": 215.04367,
+          "absolute": "2025-10-26T05:34:01.767Z"
+        }
+      },
+      {
+        "text": "within",
+        "start_timestamp": {
+          "relative": 215.04367,
+          "absolute": "2025-10-26T05:34:01.767Z"
+        },
+        "end_timestamp": {
+          "relative": 215.40367,
+          "absolute": "2025-10-26T05:34:02.127Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 215.40367,
+          "absolute": "2025-10-26T05:34:02.127Z"
+        },
+        "end_timestamp": {
+          "relative": 215.64368,
+          "absolute": "2025-10-26T05:34:02.367Z"
+        }
+      },
+      {
+        "text": "container",
+        "start_timestamp": {
+          "relative": 215.64368,
+          "absolute": "2025-10-26T05:34:02.367Z"
+        },
+        "end_timestamp": {
+          "relative": 216.16368,
+          "absolute": "2025-10-26T05:34:02.887Z"
+        }
+      },
+      {
+        "text": "environment,",
+        "start_timestamp": {
+          "relative": 216.16368,
+          "absolute": "2025-10-26T05:34:02.887Z"
+        },
+        "end_timestamp": {
+          "relative": 216.48367,
+          "absolute": "2025-10-26T05:34:03.207Z"
+        }
+      },
+      {
+        "text": "specifically",
+        "start_timestamp": {
+          "relative": 217.28368,
+          "absolute": "2025-10-26T05:34:04.007Z"
+        },
+        "end_timestamp": {
+          "relative": 218.08368,
+          "absolute": "2025-10-26T05:34:04.807Z"
+        }
+      },
+      {
+        "text": "validating",
+        "start_timestamp": {
+          "relative": 218.48367,
+          "absolute": "2025-10-26T05:34:05.207Z"
+        },
+        "end_timestamp": {
+          "relative": 219.16368,
+          "absolute": "2025-10-26T05:34:05.887Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 219.16368,
+          "absolute": "2025-10-26T05:34:05.887Z"
+        },
+        "end_timestamp": {
+          "relative": 219.40367,
+          "absolute": "2025-10-26T05:34:06.127Z"
+        }
+      },
+      {
+        "text": "large",
+        "start_timestamp": {
+          "relative": 219.40367,
+          "absolute": "2025-10-26T05:34:06.127Z"
+        },
+        "end_timestamp": {
+          "relative": 219.68367,
+          "absolute": "2025-10-26T05:34:06.407Z"
+        }
+      },
+      {
+        "text": "Amazon",
+        "start_timestamp": {
+          "relative": 220.00368,
+          "absolute": "2025-10-26T05:34:06.727Z"
+        },
+        "end_timestamp": {
+          "relative": 220.56367,
+          "absolute": "2025-10-26T05:34:07.287Z"
+        }
+      },
+      {
+        "text": "S3",
+        "start_timestamp": {
+          "relative": 220.56367,
+          "absolute": "2025-10-26T05:34:07.287Z"
+        },
+        "end_timestamp": {
+          "relative": 221.04367,
+          "absolute": "2025-10-26T05:34:07.767Z"
+        }
+      },
+      {
+        "text": "buckets.",
+        "start_timestamp": {
+          "relative": 221.04367,
+          "absolute": "2025-10-26T05:34:07.767Z"
+        },
+        "end_timestamp": {
+          "relative": 221.60367,
+          "absolute": "2025-10-26T05:34:08.327Z"
+        }
+      },
+      {
+        "text": "I'd",
+        "start_timestamp": {
+          "relative": 221.92368,
+          "absolute": "2025-10-26T05:34:08.647Z"
+        },
+        "end_timestamp": {
+          "relative": 222.32367,
+          "absolute": "2025-10-26T05:34:09.047Z"
+        }
+      },
+      {
+        "text": "estimate",
+        "start_timestamp": {
+          "relative": 222.32367,
+          "absolute": "2025-10-26T05:34:09.047Z"
+        },
+        "end_timestamp": {
+          "relative": 222.72368,
+          "absolute": "2025-10-26T05:34:09.447Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 222.72368,
+          "absolute": "2025-10-26T05:34:09.447Z"
+        },
+        "end_timestamp": {
+          "relative": 222.96268,
+          "absolute": "2025-10-26T05:34:09.686Z"
+        }
+      },
+      {
+        "text": "minimum",
+        "start_timestamp": {
+          "relative": 222.96268,
+          "absolute": "2025-10-26T05:34:09.686Z"
+        },
+        "end_timestamp": {
+          "relative": 223.44368,
+          "absolute": "2025-10-26T05:34:10.167Z"
+        }
+      },
+      {
+        "text": "10",
+        "start_timestamp": {
+          "relative": 223.52368,
+          "absolute": "2025-10-26T05:34:10.247Z"
+        },
+        "end_timestamp": {
+          "relative": 223.84367,
+          "absolute": "2025-10-26T05:34:10.567Z"
+        }
+      },
+      {
+        "text": "day",
+        "start_timestamp": {
+          "relative": 223.84367,
+          "absolute": "2025-10-26T05:34:10.567Z"
+        },
+        "end_timestamp": {
+          "relative": 224.12367,
+          "absolute": "2025-10-26T05:34:10.847Z"
+        }
+      },
+      {
+        "text": "delay",
+        "start_timestamp": {
+          "relative": 224.12367,
+          "absolute": "2025-10-26T05:34:10.847Z"
+        },
+        "end_timestamp": {
+          "relative": 224.64368,
+          "absolute": "2025-10-26T05:34:11.367Z"
+        }
+      },
+      {
+        "text": "even",
+        "start_timestamp": {
+          "relative": 224.80368,
+          "absolute": "2025-10-26T05:34:11.527Z"
+        },
+        "end_timestamp": {
+          "relative": 225.16368,
+          "absolute": "2025-10-26T05:34:11.887Z"
+        }
+      },
+      {
+        "text": "with",
+        "start_timestamp": {
+          "relative": 225.16368,
+          "absolute": "2025-10-26T05:34:11.887Z"
+        },
+        "end_timestamp": {
+          "relative": 225.44368,
+          "absolute": "2025-10-26T05:34:12.167Z"
+        }
+      },
+      {
+        "text": "John",
+        "start_timestamp": {
+          "relative": 225.44368,
+          "absolute": "2025-10-26T05:34:12.167Z"
+        },
+        "end_timestamp": {
+          "relative": 225.76367,
+          "absolute": "2025-10-26T05:34:12.487Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 225.76367,
+          "absolute": "2025-10-26T05:34:12.487Z"
+        },
+        "end_timestamp": {
+          "relative": 226.08368,
+          "absolute": "2025-10-26T05:34:12.807Z"
+        }
+      },
+      {
+        "text": "Maria",
+        "start_timestamp": {
+          "relative": 226.08368,
+          "absolute": "2025-10-26T05:34:12.807Z"
+        },
+        "end_timestamp": {
+          "relative": 226.56367,
+          "absolute": "2025-10-26T05:34:13.287Z"
+        }
+      },
+      {
+        "text": "working",
+        "start_timestamp": {
+          "relative": 226.56367,
+          "absolute": "2025-10-26T05:34:13.287Z"
+        },
+        "end_timestamp": {
+          "relative": 226.88367,
+          "absolute": "2025-10-26T05:34:13.607Z"
+        }
+      },
+      {
+        "text": "overtime.",
+        "start_timestamp": {
+          "relative": 226.88367,
+          "absolute": "2025-10-26T05:34:13.607Z"
+        },
+        "end_timestamp": {
+          "relative": 227.68367,
+          "absolute": "2025-10-26T05:34:14.407Z"
+        }
+      },
+      {
+        "text": "We",
+        "start_timestamp": {
+          "relative": 228.08368,
+          "absolute": "2025-10-26T05:34:14.807Z"
+        },
+        "end_timestamp": {
+          "relative": 228.40367,
+          "absolute": "2025-10-26T05:34:15.127Z"
+        }
+      },
+      {
+        "text": "absolutely",
+        "start_timestamp": {
+          "relative": 228.40367,
+          "absolute": "2025-10-26T05:34:15.127Z"
+        },
+        "end_timestamp": {
+          "relative": 229.08368,
+          "absolute": "2025-10-26T05:34:15.807Z"
+        }
+      },
+      {
+        "text": "do",
+        "start_timestamp": {
+          "relative": 229.08368,
+          "absolute": "2025-10-26T05:34:15.807Z"
+        },
+        "end_timestamp": {
+          "relative": 229.32367,
+          "absolute": "2025-10-26T05:34:16.047Z"
+        }
+      },
+      {
+        "text": "not",
+        "start_timestamp": {
+          "relative": 229.32367,
+          "absolute": "2025-10-26T05:34:16.047Z"
+        },
+        "end_timestamp": {
+          "relative": 229.52368,
+          "absolute": "2025-10-26T05:34:16.247Z"
+        }
+      },
+      {
+        "text": "need",
+        "start_timestamp": {
+          "relative": 229.52368,
+          "absolute": "2025-10-26T05:34:16.247Z"
+        },
+        "end_timestamp": {
+          "relative": 229.76367,
+          "absolute": "2025-10-26T05:34:16.487Z"
+        }
+      },
+      {
+        "text": "an",
+        "start_timestamp": {
+          "relative": 229.76367,
+          "absolute": "2025-10-26T05:34:16.487Z"
+        },
+        "end_timestamp": {
+          "relative": 229.96367,
+          "absolute": "2025-10-26T05:34:16.687Z"
+        }
+      },
+      {
+        "text": "external",
+        "start_timestamp": {
+          "relative": 229.96367,
+          "absolute": "2025-10-26T05:34:16.687Z"
+        },
+        "end_timestamp": {
+          "relative": 230.48367,
+          "absolute": "2025-10-26T05:34:17.207Z"
+        }
+      },
+      {
+        "text": "team.",
+        "start_timestamp": {
+          "relative": 230.48367,
+          "absolute": "2025-10-26T05:34:17.207Z"
+        },
+        "end_timestamp": {
+          "relative": 230.80368,
+          "absolute": "2025-10-26T05:34:17.527Z"
+        }
+      },
+      {
+        "text": "They'd",
+        "start_timestamp": {
+          "relative": 230.96367,
+          "absolute": "2025-10-26T05:34:17.687Z"
+        },
+        "end_timestamp": {
+          "relative": 231.40367,
+          "absolute": "2025-10-26T05:34:18.127Z"
+        }
+      },
+      {
+        "text": "spend",
+        "start_timestamp": {
+          "relative": 231.40367,
+          "absolute": "2025-10-26T05:34:18.127Z"
+        },
+        "end_timestamp": {
+          "relative": 231.72368,
+          "absolute": "2025-10-26T05:34:18.447Z"
+        }
+      },
+      {
+        "text": "five",
+        "start_timestamp": {
+          "relative": 231.72368,
+          "absolute": "2025-10-26T05:34:18.447Z"
+        },
+        "end_timestamp": {
+          "relative": 232.00368,
+          "absolute": "2025-10-26T05:34:18.727Z"
+        }
+      },
+      {
+        "text": "days",
+        "start_timestamp": {
+          "relative": 232.00368,
+          "absolute": "2025-10-26T05:34:18.727Z"
+        },
+        "end_timestamp": {
+          "relative": 232.32367,
+          "absolute": "2025-10-26T05:34:19.047Z"
+        }
+      },
+      {
+        "text": "just",
+        "start_timestamp": {
+          "relative": 232.32367,
+          "absolute": "2025-10-26T05:34:19.047Z"
+        },
+        "end_timestamp": {
+          "relative": 232.64368,
+          "absolute": "2025-10-26T05:34:19.367Z"
+        }
+      },
+      {
+        "text": "getting",
+        "start_timestamp": {
+          "relative": 232.64368,
+          "absolute": "2025-10-26T05:34:19.367Z"
+        },
+        "end_timestamp": {
+          "relative": 232.92368,
+          "absolute": "2025-10-26T05:34:19.647Z"
+        }
+      },
+      {
+        "text": "up",
+        "start_timestamp": {
+          "relative": 232.92368,
+          "absolute": "2025-10-26T05:34:19.647Z"
+        },
+        "end_timestamp": {
+          "relative": 233.20367,
+          "absolute": "2025-10-26T05:34:19.927Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 233.20367,
+          "absolute": "2025-10-26T05:34:19.927Z"
+        },
+        "end_timestamp": {
+          "relative": 233.40367,
+          "absolute": "2025-10-26T05:34:20.127Z"
+        }
+      },
+      {
+        "text": "speed",
+        "start_timestamp": {
+          "relative": 233.40367,
+          "absolute": "2025-10-26T05:34:20.127Z"
+        },
+        "end_timestamp": {
+          "relative": 233.76367,
+          "absolute": "2025-10-26T05:34:20.487Z"
+        }
+      },
+      {
+        "text": "on",
+        "start_timestamp": {
+          "relative": 233.76367,
+          "absolute": "2025-10-26T05:34:20.487Z"
+        },
+        "end_timestamp": {
+          "relative": 234.00368,
+          "absolute": "2025-10-26T05:34:20.727Z"
+        }
+      },
+      {
+        "text": "our",
+        "start_timestamp": {
+          "relative": 234.00368,
+          "absolute": "2025-10-26T05:34:20.727Z"
+        },
+        "end_timestamp": {
+          "relative": 234.24367,
+          "absolute": "2025-10-26T05:34:20.967Z"
+        }
+      },
+      {
+        "text": "internal",
+        "start_timestamp": {
+          "relative": 234.24367,
+          "absolute": "2025-10-26T05:34:20.967Z"
+        },
+        "end_timestamp": {
+          "relative": 234.72368,
+          "absolute": "2025-10-26T05:34:21.447Z"
+        }
+      },
+      {
+        "text": "stack.",
+        "start_timestamp": {
+          "relative": 234.72368,
+          "absolute": "2025-10-26T05:34:21.447Z"
+        },
+        "end_timestamp": {
+          "relative": 235.12367,
+          "absolute": "2025-10-26T05:34:21.847Z"
+        }
+      },
+      {
+        "text": "We",
+        "start_timestamp": {
+          "relative": 236.11368,
+          "absolute": "2025-10-26T05:34:22.837Z"
+        },
+        "end_timestamp": {
+          "relative": 236.23367,
+          "absolute": "2025-10-26T05:34:22.957Z"
+        }
+      },
+      {
+        "text": "need",
+        "start_timestamp": {
+          "relative": 236.23367,
+          "absolute": "2025-10-26T05:34:22.957Z"
+        },
+        "end_timestamp": {
+          "relative": 236.39368,
+          "absolute": "2025-10-26T05:34:23.117Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 236.39368,
+          "absolute": "2025-10-26T05:34:23.117Z"
+        },
+        "end_timestamp": {
+          "relative": 236.55368,
+          "absolute": "2025-10-26T05:34:23.277Z"
+        }
+      },
+      {
+        "text": "stay",
+        "start_timestamp": {
+          "relative": 236.55368,
+          "absolute": "2025-10-26T05:34:23.277Z"
+        },
+        "end_timestamp": {
+          "relative": 236.83368,
+          "absolute": "2025-10-26T05:34:23.557Z"
+        }
+      },
+      {
+        "text": "in",
+        "start_timestamp": {
+          "relative": 236.83368,
+          "absolute": "2025-10-26T05:34:23.557Z"
+        },
+        "end_timestamp": {
+          "relative": 237.15367,
+          "absolute": "2025-10-26T05:34:23.877Z"
+        }
+      },
+      {
+        "text": "house",
+        "start_timestamp": {
+          "relative": 237.15367,
+          "absolute": "2025-10-26T05:34:23.877Z"
+        },
+        "end_timestamp": {
+          "relative": 237.47368,
+          "absolute": "2025-10-26T05:34:24.197Z"
+        }
+      },
+      {
+        "text": "for",
+        "start_timestamp": {
+          "relative": 237.71367,
+          "absolute": "2025-10-26T05:34:24.437Z"
+        },
+        "end_timestamp": {
+          "relative": 237.99367,
+          "absolute": "2025-10-26T05:34:24.717Z"
+        }
+      },
+      {
+        "text": "this",
+        "start_timestamp": {
+          "relative": 237.99367,
+          "absolute": "2025-10-26T05:34:24.717Z"
+        },
+        "end_timestamp": {
+          "relative": 238.23367,
+          "absolute": "2025-10-26T05:34:24.957Z"
+        }
+      },
+      {
+        "text": "critical",
+        "start_timestamp": {
+          "relative": 238.23367,
+          "absolute": "2025-10-26T05:34:24.957Z"
+        },
+        "end_timestamp": {
+          "relative": 238.79367,
+          "absolute": "2025-10-26T05:34:25.517Z"
+        }
+      },
+      {
+        "text": "path.",
+        "start_timestamp": {
+          "relative": 238.79367,
+          "absolute": "2025-10-26T05:34:25.517Z"
+        },
+        "end_timestamp": {
+          "relative": 239.23367,
+          "absolute": "2025-10-26T05:34:25.957Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Gerald Villaran",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "tFcxYq79hD1Xsn62gMhBq95_3-PIWjo8UxWo3mLvKuM="
+        }
+      },
+      "is_host": true,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Okay,",
+        "start_timestamp": {
+          "relative": 250.83368,
+          "absolute": "2025-10-26T05:34:37.557Z"
+        },
+        "end_timestamp": {
+          "relative": 251.47368,
+          "absolute": "2025-10-26T05:34:38.197Z"
+        }
+      },
+      {
+        "text": "let's",
+        "start_timestamp": {
+          "relative": 251.63367,
+          "absolute": "2025-10-26T05:34:38.357Z"
+        },
+        "end_timestamp": {
+          "relative": 252.03368,
+          "absolute": "2025-10-26T05:34:38.757Z"
+        }
+      },
+      {
+        "text": "revisit",
+        "start_timestamp": {
+          "relative": 252.03368,
+          "absolute": "2025-10-26T05:34:38.757Z"
+        },
+        "end_timestamp": {
+          "relative": 252.55368,
+          "absolute": "2025-10-26T05:34:39.277Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 252.55368,
+          "absolute": "2025-10-26T05:34:39.277Z"
+        },
+        "end_timestamp": {
+          "relative": 252.71367,
+          "absolute": "2025-10-26T05:34:39.437Z"
+        }
+      },
+      {
+        "text": "10",
+        "start_timestamp": {
+          "relative": 252.71367,
+          "absolute": "2025-10-26T05:34:39.437Z"
+        },
+        "end_timestamp": {
+          "relative": 252.91368,
+          "absolute": "2025-10-26T05:34:39.637Z"
+        }
+      },
+      {
+        "text": "day",
+        "start_timestamp": {
+          "relative": 252.91368,
+          "absolute": "2025-10-26T05:34:39.637Z"
+        },
+        "end_timestamp": {
+          "relative": 253.19368,
+          "absolute": "2025-10-26T05:34:39.917Z"
+        }
+      },
+      {
+        "text": "estimate.",
+        "start_timestamp": {
+          "relative": 253.19368,
+          "absolute": "2025-10-26T05:34:39.917Z"
+        },
+        "end_timestamp": {
+          "relative": 253.63367,
+          "absolute": "2025-10-26T05:34:40.357Z"
+        }
+      },
+      {
+        "text": "On",
+        "start_timestamp": {
+          "relative": 253.63367,
+          "absolute": "2025-10-26T05:34:40.357Z"
+        },
+        "end_timestamp": {
+          "relative": 253.87367,
+          "absolute": "2025-10-26T05:34:40.597Z"
+        }
+      },
+      {
+        "text": "Friday",
+        "start_timestamp": {
+          "relative": 253.87367,
+          "absolute": "2025-10-26T05:34:40.597Z"
+        },
+        "end_timestamp": {
+          "relative": 254.19368,
+          "absolute": "2025-10-26T05:34:40.917Z"
+        }
+      },
+      {
+        "text": "I'll",
+        "start_timestamp": {
+          "relative": 254.75368,
+          "absolute": "2025-10-26T05:34:41.477Z"
+        },
+        "end_timestamp": {
+          "relative": 255.11368,
+          "absolute": "2025-10-26T05:34:41.837Z"
+        }
+      },
+      {
+        "text": "talk",
+        "start_timestamp": {
+          "relative": 255.11368,
+          "absolute": "2025-10-26T05:34:41.837Z"
+        },
+        "end_timestamp": {
+          "relative": 255.27368,
+          "absolute": "2025-10-26T05:34:41.997Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 255.27368,
+          "absolute": "2025-10-26T05:34:41.997Z"
+        },
+        "end_timestamp": {
+          "relative": 255.47368,
+          "absolute": "2025-10-26T05:34:42.197Z"
+        }
+      },
+      {
+        "text": "CEO",
+        "start_timestamp": {
+          "relative": 255.47368,
+          "absolute": "2025-10-26T05:34:42.197Z"
+        },
+        "end_timestamp": {
+          "relative": 256.0737,
+          "absolute": "2025-10-26T05:34:42.797Z"
+        }
+      },
+      {
+        "text": "James",
+        "start_timestamp": {
+          "relative": 256.0737,
+          "absolute": "2025-10-26T05:34:42.797Z"
+        },
+        "end_timestamp": {
+          "relative": 256.5137,
+          "absolute": "2025-10-26T05:34:43.237Z"
+        }
+      },
+      {
+        "text": "about",
+        "start_timestamp": {
+          "relative": 256.5137,
+          "absolute": "2025-10-26T05:34:43.237Z"
+        },
+        "end_timestamp": {
+          "relative": 256.9137,
+          "absolute": "2025-10-26T05:34:43.637Z"
+        }
+      },
+      {
+        "text": "budget",
+        "start_timestamp": {
+          "relative": 256.9137,
+          "absolute": "2025-10-26T05:34:43.637Z"
+        },
+        "end_timestamp": {
+          "relative": 257.4337,
+          "absolute": "2025-10-26T05:34:44.157Z"
+        }
+      },
+      {
+        "text": "flexibility.",
+        "start_timestamp": {
+          "relative": 257.4337,
+          "absolute": "2025-10-26T05:34:44.157Z"
+        },
+        "end_timestamp": {
+          "relative": 258.0337,
+          "absolute": "2025-10-26T05:34:44.757Z"
+        }
+      },
+      {
+        "text": "Sarah,",
+        "start_timestamp": {
+          "relative": 258.9137,
+          "absolute": "2025-10-26T05:34:45.637Z"
+        },
+        "end_timestamp": {
+          "relative": 259.6337,
+          "absolute": "2025-10-26T05:34:46.357Z"
+        }
+      },
+      {
+        "text": "let's",
+        "start_timestamp": {
+          "relative": 259.9537,
+          "absolute": "2025-10-26T05:34:46.677Z"
+        },
+        "end_timestamp": {
+          "relative": 260.39368,
+          "absolute": "2025-10-26T05:34:47.117Z"
+        }
+      },
+      {
+        "text": "switch",
+        "start_timestamp": {
+          "relative": 260.39368,
+          "absolute": "2025-10-26T05:34:47.117Z"
+        },
+        "end_timestamp": {
+          "relative": 260.71368,
+          "absolute": "2025-10-26T05:34:47.437Z"
+        }
+      },
+      {
+        "text": "gears.",
+        "start_timestamp": {
+          "relative": 260.71368,
+          "absolute": "2025-10-26T05:34:47.437Z"
+        },
+        "end_timestamp": {
+          "relative": 261.1537,
+          "absolute": "2025-10-26T05:34:47.877Z"
+        }
+      },
+      {
+        "text": "Tell",
+        "start_timestamp": {
+          "relative": 261.3137,
+          "absolute": "2025-10-26T05:34:48.037Z"
+        },
+        "end_timestamp": {
+          "relative": 261.5937,
+          "absolute": "2025-10-26T05:34:48.317Z"
+        }
+      },
+      {
+        "text": "us",
+        "start_timestamp": {
+          "relative": 261.5937,
+          "absolute": "2025-10-26T05:34:48.317Z"
+        },
+        "end_timestamp": {
+          "relative": 261.7937,
+          "absolute": "2025-10-26T05:34:48.517Z"
+        }
+      },
+      {
+        "text": "about",
+        "start_timestamp": {
+          "relative": 261.7937,
+          "absolute": "2025-10-26T05:34:48.517Z"
+        },
+        "end_timestamp": {
+          "relative": 262.0337,
+          "absolute": "2025-10-26T05:34:48.757Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 262.0337,
+          "absolute": "2025-10-26T05:34:48.757Z"
+        },
+        "end_timestamp": {
+          "relative": 262.2337,
+          "absolute": "2025-10-26T05:34:48.957Z"
+        }
+      },
+      {
+        "text": "marketing",
+        "start_timestamp": {
+          "relative": 262.2337,
+          "absolute": "2025-10-26T05:34:48.957Z"
+        },
+        "end_timestamp": {
+          "relative": 262.67368,
+          "absolute": "2025-10-26T05:34:49.397Z"
+        }
+      },
+      {
+        "text": "narrative.",
+        "start_timestamp": {
+          "relative": 262.67368,
+          "absolute": "2025-10-26T05:34:49.397Z"
+        },
+        "end_timestamp": {
+          "relative": 263.2337,
+          "absolute": "2025-10-26T05:34:49.957Z"
+        }
+      },
+      {
+        "text": "Something",
+        "start_timestamp": {
+          "relative": 263.6837,
+          "absolute": "2025-10-26T05:34:50.407Z"
+        },
+        "end_timestamp": {
+          "relative": 263.8837,
+          "absolute": "2025-10-26T05:34:50.607Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 263.8837,
+          "absolute": "2025-10-26T05:34:50.607Z"
+        },
+        "end_timestamp": {
+          "relative": 264.1237,
+          "absolute": "2025-10-26T05:34:50.847Z"
+        }
+      },
+      {
+        "text": "lift",
+        "start_timestamp": {
+          "relative": 264.1237,
+          "absolute": "2025-10-26T05:34:50.847Z"
+        },
+        "end_timestamp": {
+          "relative": 264.4037,
+          "absolute": "2025-10-26T05:34:51.127Z"
+        }
+      },
+      {
+        "text": "our",
+        "start_timestamp": {
+          "relative": 264.4037,
+          "absolute": "2025-10-26T05:34:51.127Z"
+        },
+        "end_timestamp": {
+          "relative": 264.6037,
+          "absolute": "2025-10-26T05:34:51.327Z"
+        }
+      },
+      {
+        "text": "spirits",
+        "start_timestamp": {
+          "relative": 264.6037,
+          "absolute": "2025-10-26T05:34:51.327Z"
+        },
+        "end_timestamp": {
+          "relative": 265.1237,
+          "absolute": "2025-10-26T05:34:51.847Z"
+        }
+      },
+      {
+        "text": "perhaps?",
+        "start_timestamp": {
+          "relative": 265.1237,
+          "absolute": "2025-10-26T05:34:51.847Z"
+        },
+        "end_timestamp": {
+          "relative": 265.6837,
+          "absolute": "2025-10-26T05:34:52.407Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 200,
+      "name": "Charlie Mike V",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "xbiD5u-u665uOIz-eJmCAQKDgI9A-3WCKuB_F22OpyQ="
+        }
+      },
+      "is_host": false,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Absolutely.",
+        "start_timestamp": {
+          "relative": 277.6037,
+          "absolute": "2025-10-26T05:35:04.327Z"
+        },
+        "end_timestamp": {
+          "relative": 278.4837,
+          "absolute": "2025-10-26T05:35:05.207Z"
+        }
+      },
+      {
+        "text": "I",
+        "start_timestamp": {
+          "relative": 278.7237,
+          "absolute": "2025-10-26T05:35:05.447Z"
+        },
+        "end_timestamp": {
+          "relative": 279.0437,
+          "absolute": "2025-10-26T05:35:05.767Z"
+        }
+      },
+      {
+        "text": "had",
+        "start_timestamp": {
+          "relative": 279.0437,
+          "absolute": "2025-10-26T05:35:05.767Z"
+        },
+        "end_timestamp": {
+          "relative": 279.2837,
+          "absolute": "2025-10-26T05:35:06.007Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 279.2837,
+          "absolute": "2025-10-26T05:35:06.007Z"
+        },
+        "end_timestamp": {
+          "relative": 279.4827,
+          "absolute": "2025-10-26T05:35:06.206Z"
+        }
+      },
+      {
+        "text": "fantastic",
+        "start_timestamp": {
+          "relative": 279.4827,
+          "absolute": "2025-10-26T05:35:06.206Z"
+        },
+        "end_timestamp": {
+          "relative": 280.08368,
+          "absolute": "2025-10-26T05:35:06.807Z"
+        }
+      },
+      {
+        "text": "call",
+        "start_timestamp": {
+          "relative": 280.08368,
+          "absolute": "2025-10-26T05:35:06.807Z"
+        },
+        "end_timestamp": {
+          "relative": 280.36368,
+          "absolute": "2025-10-26T05:35:07.087Z"
+        }
+      },
+      {
+        "text": "with",
+        "start_timestamp": {
+          "relative": 280.36368,
+          "absolute": "2025-10-26T05:35:07.087Z"
+        },
+        "end_timestamp": {
+          "relative": 280.6037,
+          "absolute": "2025-10-26T05:35:07.327Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 280.6037,
+          "absolute": "2025-10-26T05:35:07.327Z"
+        },
+        "end_timestamp": {
+          "relative": 280.80368,
+          "absolute": "2025-10-26T05:35:07.527Z"
+        }
+      },
+      {
+        "text": "AI",
+        "start_timestamp": {
+          "relative": 280.80368,
+          "absolute": "2025-10-26T05:35:07.527Z"
+        },
+        "end_timestamp": {
+          "relative": 281.2837,
+          "absolute": "2025-10-26T05:35:08.007Z"
+        }
+      },
+      {
+        "text": "Digest",
+        "start_timestamp": {
+          "relative": 281.2837,
+          "absolute": "2025-10-26T05:35:08.007Z"
+        },
+        "end_timestamp": {
+          "relative": 281.80368,
+          "absolute": "2025-10-26T05:35:08.527Z"
+        }
+      },
+      {
+        "text": "magazine.",
+        "start_timestamp": {
+          "relative": 281.80368,
+          "absolute": "2025-10-26T05:35:08.527Z"
+        },
+        "end_timestamp": {
+          "relative": 282.4837,
+          "absolute": "2025-10-26T05:35:09.207Z"
+        }
+      },
+      {
+        "text": "They",
+        "start_timestamp": {
+          "relative": 282.96368,
+          "absolute": "2025-10-26T05:35:09.687Z"
+        },
+        "end_timestamp": {
+          "relative": 283.24368,
+          "absolute": "2025-10-26T05:35:09.967Z"
+        }
+      },
+      {
+        "text": "are",
+        "start_timestamp": {
+          "relative": 283.24368,
+          "absolute": "2025-10-26T05:35:09.967Z"
+        },
+        "end_timestamp": {
+          "relative": 283.4837,
+          "absolute": "2025-10-26T05:35:10.207Z"
+        }
+      },
+      {
+        "text": "very",
+        "start_timestamp": {
+          "relative": 283.4837,
+          "absolute": "2025-10-26T05:35:10.207Z"
+        },
+        "end_timestamp": {
+          "relative": 283.8437,
+          "absolute": "2025-10-26T05:35:10.567Z"
+        }
+      },
+      {
+        "text": "interested",
+        "start_timestamp": {
+          "relative": 283.8437,
+          "absolute": "2025-10-26T05:35:10.567Z"
+        },
+        "end_timestamp": {
+          "relative": 284.5637,
+          "absolute": "2025-10-26T05:35:11.287Z"
+        }
+      },
+      {
+        "text": "in",
+        "start_timestamp": {
+          "relative": 284.5637,
+          "absolute": "2025-10-26T05:35:11.287Z"
+        },
+        "end_timestamp": {
+          "relative": 284.96368,
+          "absolute": "2025-10-26T05:35:11.687Z"
+        }
+      },
+      {
+        "text": "an",
+        "start_timestamp": {
+          "relative": 285.6037,
+          "absolute": "2025-10-26T05:35:12.327Z"
+        },
+        "end_timestamp": {
+          "relative": 285.96368,
+          "absolute": "2025-10-26T05:35:12.687Z"
+        }
+      },
+      {
+        "text": "exclusive",
+        "start_timestamp": {
+          "relative": 285.96368,
+          "absolute": "2025-10-26T05:35:12.687Z"
+        },
+        "end_timestamp": {
+          "relative": 286.7637,
+          "absolute": "2025-10-26T05:35:13.487Z"
+        }
+      },
+      {
+        "text": "feature.",
+        "start_timestamp": {
+          "relative": 286.7637,
+          "absolute": "2025-10-26T05:35:13.487Z"
+        },
+        "end_timestamp": {
+          "relative": 287.2037,
+          "absolute": "2025-10-26T05:35:13.927Z"
+        }
+      },
+      {
+        "text": "Our",
+        "start_timestamp": {
+          "relative": 287.8437,
+          "absolute": "2025-10-26T05:35:14.567Z"
+        },
+        "end_timestamp": {
+          "relative": 288.2037,
+          "absolute": "2025-10-26T05:35:14.927Z"
+        }
+      },
+      {
+        "text": "main",
+        "start_timestamp": {
+          "relative": 288.2037,
+          "absolute": "2025-10-26T05:35:14.927Z"
+        },
+        "end_timestamp": {
+          "relative": 288.52368,
+          "absolute": "2025-10-26T05:35:15.247Z"
+        }
+      },
+      {
+        "text": "message",
+        "start_timestamp": {
+          "relative": 288.52368,
+          "absolute": "2025-10-26T05:35:15.247Z"
+        },
+        "end_timestamp": {
+          "relative": 288.92368,
+          "absolute": "2025-10-26T05:35:15.647Z"
+        }
+      },
+      {
+        "text": "is",
+        "start_timestamp": {
+          "relative": 288.92368,
+          "absolute": "2025-10-26T05:35:15.647Z"
+        },
+        "end_timestamp": {
+          "relative": 289.1637,
+          "absolute": "2025-10-26T05:35:15.887Z"
+        }
+      },
+      {
+        "text": "focusing",
+        "start_timestamp": {
+          "relative": 289.1637,
+          "absolute": "2025-10-26T05:35:15.887Z"
+        },
+        "end_timestamp": {
+          "relative": 289.64368,
+          "absolute": "2025-10-26T05:35:16.367Z"
+        }
+      },
+      {
+        "text": "on",
+        "start_timestamp": {
+          "relative": 289.64368,
+          "absolute": "2025-10-26T05:35:16.367Z"
+        },
+        "end_timestamp": {
+          "relative": 289.80368,
+          "absolute": "2025-10-26T05:35:16.527Z"
+        }
+      },
+      {
+        "text": "how",
+        "start_timestamp": {
+          "relative": 289.80368,
+          "absolute": "2025-10-26T05:35:16.527Z"
+        },
+        "end_timestamp": {
+          "relative": 290.0037,
+          "absolute": "2025-10-26T05:35:16.727Z"
+        }
+      },
+      {
+        "text": "Clarity",
+        "start_timestamp": {
+          "relative": 290.0037,
+          "absolute": "2025-10-26T05:35:16.727Z"
+        },
+        "end_timestamp": {
+          "relative": 290.64368,
+          "absolute": "2025-10-26T05:35:17.367Z"
+        }
+      },
+      {
+        "text": "Engine",
+        "start_timestamp": {
+          "relative": 290.64368,
+          "absolute": "2025-10-26T05:35:17.367Z"
+        },
+        "end_timestamp": {
+          "relative": 291.2037,
+          "absolute": "2025-10-26T05:35:17.927Z"
+        }
+      },
+      {
+        "text": "democratizes",
+        "start_timestamp": {
+          "relative": 291.8437,
+          "absolute": "2025-10-26T05:35:18.567Z"
+        },
+        "end_timestamp": {
+          "relative": 292.7637,
+          "absolute": "2025-10-26T05:35:19.487Z"
+        }
+      },
+      {
+        "text": "advanced",
+        "start_timestamp": {
+          "relative": 292.7637,
+          "absolute": "2025-10-26T05:35:19.487Z"
+        },
+        "end_timestamp": {
+          "relative": 293.36368,
+          "absolute": "2025-10-26T05:35:20.087Z"
+        }
+      },
+      {
+        "text": "text",
+        "start_timestamp": {
+          "relative": 293.36368,
+          "absolute": "2025-10-26T05:35:20.087Z"
+        },
+        "end_timestamp": {
+          "relative": 293.7637,
+          "absolute": "2025-10-26T05:35:20.487Z"
+        }
+      },
+      {
+        "text": "analysis,",
+        "start_timestamp": {
+          "relative": 293.8437,
+          "absolute": "2025-10-26T05:35:20.567Z"
+        },
+        "end_timestamp": {
+          "relative": 294.5637,
+          "absolute": "2025-10-26T05:35:21.287Z"
+        }
+      },
+      {
+        "text": "making",
+        "start_timestamp": {
+          "relative": 294.8837,
+          "absolute": "2025-10-26T05:35:21.607Z"
+        },
+        "end_timestamp": {
+          "relative": 295.2037,
+          "absolute": "2025-10-26T05:35:21.927Z"
+        }
+      },
+      {
+        "text": "it",
+        "start_timestamp": {
+          "relative": 295.2037,
+          "absolute": "2025-10-26T05:35:21.927Z"
+        },
+        "end_timestamp": {
+          "relative": 295.4437,
+          "absolute": "2025-10-26T05:35:22.167Z"
+        }
+      },
+      {
+        "text": "easy,",
+        "start_timestamp": {
+          "relative": 295.4437,
+          "absolute": "2025-10-26T05:35:22.167Z"
+        },
+        "end_timestamp": {
+          "relative": 295.8837,
+          "absolute": "2025-10-26T05:35:22.607Z"
+        }
+      },
+      {
+        "text": "intuitive",
+        "start_timestamp": {
+          "relative": 295.8837,
+          "absolute": "2025-10-26T05:35:22.607Z"
+        },
+        "end_timestamp": {
+          "relative": 296.4437,
+          "absolute": "2025-10-26T05:35:23.167Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 296.4437,
+          "absolute": "2025-10-26T05:35:23.167Z"
+        },
+        "end_timestamp": {
+          "relative": 296.80368,
+          "absolute": "2025-10-26T05:35:23.527Z"
+        }
+      },
+      {
+        "text": "affordable",
+        "start_timestamp": {
+          "relative": 296.80368,
+          "absolute": "2025-10-26T05:35:23.527Z"
+        },
+        "end_timestamp": {
+          "relative": 297.4037,
+          "absolute": "2025-10-26T05:35:24.127Z"
+        }
+      },
+      {
+        "text": "for",
+        "start_timestamp": {
+          "relative": 297.4037,
+          "absolute": "2025-10-26T05:35:24.127Z"
+        },
+        "end_timestamp": {
+          "relative": 297.6037,
+          "absolute": "2025-10-26T05:35:24.327Z"
+        }
+      },
+      {
+        "text": "smaller",
+        "start_timestamp": {
+          "relative": 297.6037,
+          "absolute": "2025-10-26T05:35:24.327Z"
+        },
+        "end_timestamp": {
+          "relative": 298.1637,
+          "absolute": "2025-10-26T05:35:24.887Z"
+        }
+      },
+      {
+        "text": "teams.",
+        "start_timestamp": {
+          "relative": 298.1637,
+          "absolute": "2025-10-26T05:35:24.887Z"
+        },
+        "end_timestamp": {
+          "relative": 298.7237,
+          "absolute": "2025-10-26T05:35:25.447Z"
+        }
+      },
+      {
+        "text": "We're",
+        "start_timestamp": {
+          "relative": 299.0437,
+          "absolute": "2025-10-26T05:35:25.767Z"
+        },
+        "end_timestamp": {
+          "relative": 299.36368,
+          "absolute": "2025-10-26T05:35:26.087Z"
+        }
+      },
+      {
+        "text": "calling",
+        "start_timestamp": {
+          "relative": 299.36368,
+          "absolute": "2025-10-26T05:35:26.087Z"
+        },
+        "end_timestamp": {
+          "relative": 299.6837,
+          "absolute": "2025-10-26T05:35:26.407Z"
+        }
+      },
+      {
+        "text": "this",
+        "start_timestamp": {
+          "relative": 299.6837,
+          "absolute": "2025-10-26T05:35:26.407Z"
+        },
+        "end_timestamp": {
+          "relative": 300.0037,
+          "absolute": "2025-10-26T05:35:26.727Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 300.1637,
+          "absolute": "2025-10-26T05:35:26.887Z"
+        },
+        "end_timestamp": {
+          "relative": 300.52368,
+          "absolute": "2025-10-26T05:35:27.247Z"
+        }
+      },
+      {
+        "text": "NLP",
+        "start_timestamp": {
+          "relative": 300.52368,
+          "absolute": "2025-10-26T05:35:27.247Z"
+        },
+        "end_timestamp": {
+          "relative": 301.2037,
+          "absolute": "2025-10-26T05:35:27.927Z"
+        }
+      },
+      {
+        "text": "for",
+        "start_timestamp": {
+          "relative": 301.2037,
+          "absolute": "2025-10-26T05:35:27.927Z"
+        },
+        "end_timestamp": {
+          "relative": 301.52368,
+          "absolute": "2025-10-26T05:35:28.247Z"
+        }
+      },
+      {
+        "text": "Everyone",
+        "start_timestamp": {
+          "relative": 301.52368,
+          "absolute": "2025-10-26T05:35:28.247Z"
+        },
+        "end_timestamp": {
+          "relative": 301.92368,
+          "absolute": "2025-10-26T05:35:28.647Z"
+        }
+      },
+      {
+        "text": "campaign.",
+        "start_timestamp": {
+          "relative": 302.1637,
+          "absolute": "2025-10-26T05:35:28.887Z"
+        },
+        "end_timestamp": {
+          "relative": 302.5637,
+          "absolute": "2025-10-26T05:35:29.287Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 300,
+      "name": "David",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": null
+        }
+      },
+      "is_host": false,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "I",
+        "start_timestamp": {
+          "relative": 319.4537,
+          "absolute": "2025-10-26T05:35:46.177Z"
+        },
+        "end_timestamp": {
+          "relative": 319.5737,
+          "absolute": "2025-10-26T05:35:46.297Z"
+        }
+      },
+      {
+        "text": "like",
+        "start_timestamp": {
+          "relative": 319.5737,
+          "absolute": "2025-10-26T05:35:46.297Z"
+        },
+        "end_timestamp": {
+          "relative": 319.77368,
+          "absolute": "2025-10-26T05:35:46.497Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 319.77368,
+          "absolute": "2025-10-26T05:35:46.497Z"
+        },
+        "end_timestamp": {
+          "relative": 320.05368,
+          "absolute": "2025-10-26T05:35:46.777Z"
+        }
+      },
+      {
+        "text": "NLP",
+        "start_timestamp": {
+          "relative": 320.05368,
+          "absolute": "2025-10-26T05:35:46.777Z"
+        },
+        "end_timestamp": {
+          "relative": 320.6937,
+          "absolute": "2025-10-26T05:35:47.417Z"
+        }
+      },
+      {
+        "text": "for",
+        "start_timestamp": {
+          "relative": 320.6937,
+          "absolute": "2025-10-26T05:35:47.417Z"
+        },
+        "end_timestamp": {
+          "relative": 320.9737,
+          "absolute": "2025-10-26T05:35:47.697Z"
+        }
+      },
+      {
+        "text": "Everyone",
+        "start_timestamp": {
+          "relative": 320.9737,
+          "absolute": "2025-10-26T05:35:47.697Z"
+        },
+        "end_timestamp": {
+          "relative": 321.2937,
+          "absolute": "2025-10-26T05:35:48.017Z"
+        }
+      },
+      {
+        "text": "angle,",
+        "start_timestamp": {
+          "relative": 321.5337,
+          "absolute": "2025-10-26T05:35:48.257Z"
+        },
+        "end_timestamp": {
+          "relative": 322.0137,
+          "absolute": "2025-10-26T05:35:48.737Z"
+        }
+      },
+      {
+        "text": "but",
+        "start_timestamp": {
+          "relative": 322.0137,
+          "absolute": "2025-10-26T05:35:48.737Z"
+        },
+        "end_timestamp": {
+          "relative": 322.2937,
+          "absolute": "2025-10-26T05:35:49.017Z"
+        }
+      },
+      {
+        "text": "are",
+        "start_timestamp": {
+          "relative": 322.2937,
+          "absolute": "2025-10-26T05:35:49.017Z"
+        },
+        "end_timestamp": {
+          "relative": 322.5337,
+          "absolute": "2025-10-26T05:35:49.257Z"
+        }
+      },
+      {
+        "text": "we",
+        "start_timestamp": {
+          "relative": 322.5337,
+          "absolute": "2025-10-26T05:35:49.257Z"
+        },
+        "end_timestamp": {
+          "relative": 322.77368,
+          "absolute": "2025-10-26T05:35:49.497Z"
+        }
+      },
+      {
+        "text": "sure",
+        "start_timestamp": {
+          "relative": 322.77368,
+          "absolute": "2025-10-26T05:35:49.497Z"
+        },
+        "end_timestamp": {
+          "relative": 323.0937,
+          "absolute": "2025-10-26T05:35:49.817Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 323.0937,
+          "absolute": "2025-10-26T05:35:49.817Z"
+        },
+        "end_timestamp": {
+          "relative": 323.33368,
+          "absolute": "2025-10-26T05:35:50.057Z"
+        }
+      },
+      {
+        "text": "model",
+        "start_timestamp": {
+          "relative": 323.33368,
+          "absolute": "2025-10-26T05:35:50.057Z"
+        },
+        "end_timestamp": {
+          "relative": 323.6537,
+          "absolute": "2025-10-26T05:35:50.377Z"
+        }
+      },
+      {
+        "text": "is",
+        "start_timestamp": {
+          "relative": 323.6537,
+          "absolute": "2025-10-26T05:35:50.377Z"
+        },
+        "end_timestamp": {
+          "relative": 323.8537,
+          "absolute": "2025-10-26T05:35:50.577Z"
+        }
+      },
+      {
+        "text": "easy",
+        "start_timestamp": {
+          "relative": 323.8537,
+          "absolute": "2025-10-26T05:35:50.577Z"
+        },
+        "end_timestamp": {
+          "relative": 324.2537,
+          "absolute": "2025-10-26T05:35:50.977Z"
+        }
+      },
+      {
+        "text": "enough?",
+        "start_timestamp": {
+          "relative": 324.2537,
+          "absolute": "2025-10-26T05:35:50.977Z"
+        },
+        "end_timestamp": {
+          "relative": 324.5737,
+          "absolute": "2025-10-26T05:35:51.297Z"
+        }
+      },
+      {
+        "text": "The",
+        "start_timestamp": {
+          "relative": 325.4537,
+          "absolute": "2025-10-26T05:35:52.177Z"
+        },
+        "end_timestamp": {
+          "relative": 325.7337,
+          "absolute": "2025-10-26T05:35:52.457Z"
+        }
+      },
+      {
+        "text": "current",
+        "start_timestamp": {
+          "relative": 325.7337,
+          "absolute": "2025-10-26T05:35:52.457Z"
+        },
+        "end_timestamp": {
+          "relative": 326.0137,
+          "absolute": "2025-10-26T05:35:52.737Z"
+        }
+      },
+      {
+        "text": "user",
+        "start_timestamp": {
+          "relative": 326.0937,
+          "absolute": "2025-10-26T05:35:52.817Z"
+        },
+        "end_timestamp": {
+          "relative": 326.5737,
+          "absolute": "2025-10-26T05:35:53.297Z"
+        }
+      },
+      {
+        "text": "onboarding",
+        "start_timestamp": {
+          "relative": 326.5737,
+          "absolute": "2025-10-26T05:35:53.297Z"
+        },
+        "end_timestamp": {
+          "relative": 327.2537,
+          "absolute": "2025-10-26T05:35:53.977Z"
+        }
+      },
+      {
+        "text": "requires",
+        "start_timestamp": {
+          "relative": 327.2537,
+          "absolute": "2025-10-26T05:35:53.977Z"
+        },
+        "end_timestamp": {
+          "relative": 327.77368,
+          "absolute": "2025-10-26T05:35:54.497Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 327.77368,
+          "absolute": "2025-10-26T05:35:54.497Z"
+        },
+        "end_timestamp": {
+          "relative": 327.9737,
+          "absolute": "2025-10-26T05:35:54.697Z"
+        }
+      },
+      {
+        "text": "decent",
+        "start_timestamp": {
+          "relative": 327.9737,
+          "absolute": "2025-10-26T05:35:54.697Z"
+        },
+        "end_timestamp": {
+          "relative": 328.3737,
+          "absolute": "2025-10-26T05:35:55.097Z"
+        }
+      },
+      {
+        "text": "understanding",
+        "start_timestamp": {
+          "relative": 328.3737,
+          "absolute": "2025-10-26T05:35:55.097Z"
+        },
+        "end_timestamp": {
+          "relative": 329.0137,
+          "absolute": "2025-10-26T05:35:55.737Z"
+        }
+      },
+      {
+        "text": "of",
+        "start_timestamp": {
+          "relative": 329.0137,
+          "absolute": "2025-10-26T05:35:55.737Z"
+        },
+        "end_timestamp": {
+          "relative": 329.21368,
+          "absolute": "2025-10-26T05:35:55.937Z"
+        }
+      },
+      {
+        "text": "API",
+        "start_timestamp": {
+          "relative": 329.21368,
+          "absolute": "2025-10-26T05:35:55.937Z"
+        },
+        "end_timestamp": {
+          "relative": 329.8137,
+          "absolute": "2025-10-26T05:35:56.537Z"
+        }
+      },
+      {
+        "text": "configuration.",
+        "start_timestamp": {
+          "relative": 329.8137,
+          "absolute": "2025-10-26T05:35:56.537Z"
+        },
+        "end_timestamp": {
+          "relative": 330.5737,
+          "absolute": "2025-10-26T05:35:57.297Z"
+        }
+      },
+      {
+        "text": "We",
+        "start_timestamp": {
+          "relative": 332.0137,
+          "absolute": "2025-10-26T05:35:58.737Z"
+        },
+        "end_timestamp": {
+          "relative": 332.2937,
+          "absolute": "2025-10-26T05:35:59.017Z"
+        }
+      },
+      {
+        "text": "need",
+        "start_timestamp": {
+          "relative": 332.2937,
+          "absolute": "2025-10-26T05:35:59.017Z"
+        },
+        "end_timestamp": {
+          "relative": 332.4537,
+          "absolute": "2025-10-26T05:35:59.177Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 332.4537,
+          "absolute": "2025-10-26T05:35:59.177Z"
+        },
+        "end_timestamp": {
+          "relative": 332.6937,
+          "absolute": "2025-10-26T05:35:59.417Z"
+        }
+      },
+      {
+        "text": "simplify",
+        "start_timestamp": {
+          "relative": 332.6937,
+          "absolute": "2025-10-26T05:35:59.417Z"
+        },
+        "end_timestamp": {
+          "relative": 333.21368,
+          "absolute": "2025-10-26T05:35:59.937Z"
+        }
+      },
+      {
+        "text": "that",
+        "start_timestamp": {
+          "relative": 333.4537,
+          "absolute": "2025-10-26T05:36:00.177Z"
+        },
+        "end_timestamp": {
+          "relative": 333.8537,
+          "absolute": "2025-10-26T05:36:00.577Z"
+        }
+      },
+      {
+        "text": "before",
+        "start_timestamp": {
+          "relative": 333.9337,
+          "absolute": "2025-10-26T05:36:00.657Z"
+        },
+        "end_timestamp": {
+          "relative": 334.2937,
+          "absolute": "2025-10-26T05:36:01.017Z"
+        }
+      },
+      {
+        "text": "you",
+        "start_timestamp": {
+          "relative": 334.2937,
+          "absolute": "2025-10-26T05:36:01.017Z"
+        },
+        "end_timestamp": {
+          "relative": 334.5737,
+          "absolute": "2025-10-26T05:36:01.297Z"
+        }
+      },
+      {
+        "text": "promise",
+        "start_timestamp": {
+          "relative": 334.5737,
+          "absolute": "2025-10-26T05:36:01.297Z"
+        },
+        "end_timestamp": {
+          "relative": 335.1337,
+          "absolute": "2025-10-26T05:36:01.857Z"
+        }
+      },
+      {
+        "text": "easy",
+        "start_timestamp": {
+          "relative": 335.1337,
+          "absolute": "2025-10-26T05:36:01.857Z"
+        },
+        "end_timestamp": {
+          "relative": 335.7337,
+          "absolute": "2025-10-26T05:36:02.457Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 335.7337,
+          "absolute": "2025-10-26T05:36:02.457Z"
+        },
+        "end_timestamp": {
+          "relative": 336.0137,
+          "absolute": "2025-10-26T05:36:02.737Z"
+        }
+      },
+      {
+        "text": "everybody.",
+        "start_timestamp": {
+          "relative": 336.0137,
+          "absolute": "2025-10-26T05:36:02.737Z"
+        },
+        "end_timestamp": {
+          "relative": 336.6537,
+          "absolute": "2025-10-26T05:36:03.377Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 200,
+      "name": "Charlie Mike V",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "xbiD5u-u665uOIz-eJmCAQKDgI9A-3WCKuB_F22OpyQ="
+        }
+      },
+      "is_host": false,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "That's",
+        "start_timestamp": {
+          "relative": 344.9037,
+          "absolute": "2025-10-26T05:36:11.627Z"
+        },
+        "end_timestamp": {
+          "relative": 345.30368,
+          "absolute": "2025-10-26T05:36:12.027Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 345.30368,
+          "absolute": "2025-10-26T05:36:12.027Z"
+        },
+        "end_timestamp": {
+          "relative": 345.5437,
+          "absolute": "2025-10-26T05:36:12.267Z"
+        }
+      },
+      {
+        "text": "valid",
+        "start_timestamp": {
+          "relative": 345.5437,
+          "absolute": "2025-10-26T05:36:12.267Z"
+        },
+        "end_timestamp": {
+          "relative": 345.9437,
+          "absolute": "2025-10-26T05:36:12.667Z"
+        }
+      },
+      {
+        "text": "point,",
+        "start_timestamp": {
+          "relative": 345.9437,
+          "absolute": "2025-10-26T05:36:12.667Z"
+        },
+        "end_timestamp": {
+          "relative": 346.2637,
+          "absolute": "2025-10-26T05:36:12.987Z"
+        }
+      },
+      {
+        "text": "David.",
+        "start_timestamp": {
+          "relative": 346.74368,
+          "absolute": "2025-10-26T05:36:13.467Z"
+        },
+        "end_timestamp": {
+          "relative": 347.46368,
+          "absolute": "2025-10-26T05:36:14.187Z"
+        }
+      },
+      {
+        "text": "Our",
+        "start_timestamp": {
+          "relative": 348.02368,
+          "absolute": "2025-10-26T05:36:14.747Z"
+        },
+        "end_timestamp": {
+          "relative": 348.3437,
+          "absolute": "2025-10-26T05:36:15.067Z"
+        }
+      },
+      {
+        "text": "marketing",
+        "start_timestamp": {
+          "relative": 348.3437,
+          "absolute": "2025-10-26T05:36:15.067Z"
+        },
+        "end_timestamp": {
+          "relative": 348.9437,
+          "absolute": "2025-10-26T05:36:15.667Z"
+        }
+      },
+      {
+        "text": "language",
+        "start_timestamp": {
+          "relative": 348.9437,
+          "absolute": "2025-10-26T05:36:15.667Z"
+        },
+        "end_timestamp": {
+          "relative": 349.3837,
+          "absolute": "2025-10-26T05:36:16.107Z"
+        }
+      },
+      {
+        "text": "focuses",
+        "start_timestamp": {
+          "relative": 349.3837,
+          "absolute": "2025-10-26T05:36:16.107Z"
+        },
+        "end_timestamp": {
+          "relative": 349.9437,
+          "absolute": "2025-10-26T05:36:16.667Z"
+        }
+      },
+      {
+        "text": "on",
+        "start_timestamp": {
+          "relative": 349.9437,
+          "absolute": "2025-10-26T05:36:16.667Z"
+        },
+        "end_timestamp": {
+          "relative": 350.1837,
+          "absolute": "2025-10-26T05:36:16.907Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 350.1837,
+          "absolute": "2025-10-26T05:36:16.907Z"
+        },
+        "end_timestamp": {
+          "relative": 350.42368,
+          "absolute": "2025-10-26T05:36:17.147Z"
+        }
+      },
+      {
+        "text": "result",
+        "start_timestamp": {
+          "relative": 350.42368,
+          "absolute": "2025-10-26T05:36:17.147Z"
+        },
+        "end_timestamp": {
+          "relative": 350.6637,
+          "absolute": "2025-10-26T05:36:17.387Z"
+        }
+      },
+      {
+        "text": "being",
+        "start_timestamp": {
+          "relative": 351.0637,
+          "absolute": "2025-10-26T05:36:17.787Z"
+        },
+        "end_timestamp": {
+          "relative": 351.42368,
+          "absolute": "2025-10-26T05:36:18.147Z"
+        }
+      },
+      {
+        "text": "easy,",
+        "start_timestamp": {
+          "relative": 351.42368,
+          "absolute": "2025-10-26T05:36:18.147Z"
+        },
+        "end_timestamp": {
+          "relative": 352.1037,
+          "absolute": "2025-10-26T05:36:18.827Z"
+        }
+      },
+      {
+        "text": "not",
+        "start_timestamp": {
+          "relative": 352.3437,
+          "absolute": "2025-10-26T05:36:19.067Z"
+        },
+        "end_timestamp": {
+          "relative": 352.6237,
+          "absolute": "2025-10-26T05:36:19.347Z"
+        }
+      },
+      {
+        "text": "necessarily",
+        "start_timestamp": {
+          "relative": 352.6237,
+          "absolute": "2025-10-26T05:36:19.347Z"
+        },
+        "end_timestamp": {
+          "relative": 353.5437,
+          "absolute": "2025-10-26T05:36:20.267Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 353.5437,
+          "absolute": "2025-10-26T05:36:20.267Z"
+        },
+        "end_timestamp": {
+          "relative": 353.8237,
+          "absolute": "2025-10-26T05:36:20.547Z"
+        }
+      },
+      {
+        "text": "setup.",
+        "start_timestamp": {
+          "relative": 353.8237,
+          "absolute": "2025-10-26T05:36:20.547Z"
+        },
+        "end_timestamp": {
+          "relative": 354.3437,
+          "absolute": "2025-10-26T05:36:21.067Z"
+        }
+      },
+      {
+        "text": "We're",
+        "start_timestamp": {
+          "relative": 355.30368,
+          "absolute": "2025-10-26T05:36:22.027Z"
+        },
+        "end_timestamp": {
+          "relative": 355.7837,
+          "absolute": "2025-10-26T05:36:22.507Z"
+        }
+      },
+      {
+        "text": "working",
+        "start_timestamp": {
+          "relative": 355.7837,
+          "absolute": "2025-10-26T05:36:22.507Z"
+        },
+        "end_timestamp": {
+          "relative": 356.1037,
+          "absolute": "2025-10-26T05:36:22.827Z"
+        }
+      },
+      {
+        "text": "with",
+        "start_timestamp": {
+          "relative": 356.1037,
+          "absolute": "2025-10-26T05:36:22.827Z"
+        },
+        "end_timestamp": {
+          "relative": 356.5037,
+          "absolute": "2025-10-26T05:36:23.227Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 356.5037,
+          "absolute": "2025-10-26T05:36:23.227Z"
+        },
+        "end_timestamp": {
+          "relative": 356.7837,
+          "absolute": "2025-10-26T05:36:23.507Z"
+        }
+      },
+      {
+        "text": "product",
+        "start_timestamp": {
+          "relative": 356.7837,
+          "absolute": "2025-10-26T05:36:23.507Z"
+        },
+        "end_timestamp": {
+          "relative": 357.0637,
+          "absolute": "2025-10-26T05:36:23.787Z"
+        }
+      },
+      {
+        "text": "design",
+        "start_timestamp": {
+          "relative": 357.0637,
+          "absolute": "2025-10-26T05:36:23.787Z"
+        },
+        "end_timestamp": {
+          "relative": 357.46368,
+          "absolute": "2025-10-26T05:36:24.187Z"
+        }
+      },
+      {
+        "text": "team",
+        "start_timestamp": {
+          "relative": 357.46368,
+          "absolute": "2025-10-26T05:36:24.187Z"
+        },
+        "end_timestamp": {
+          "relative": 357.7837,
+          "absolute": "2025-10-26T05:36:24.507Z"
+        }
+      },
+      {
+        "text": "on",
+        "start_timestamp": {
+          "relative": 357.7837,
+          "absolute": "2025-10-26T05:36:24.507Z"
+        },
+        "end_timestamp": {
+          "relative": 358.1037,
+          "absolute": "2025-10-26T05:36:24.827Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 358.1037,
+          "absolute": "2025-10-26T05:36:24.827Z"
+        },
+        "end_timestamp": {
+          "relative": 358.3837,
+          "absolute": "2025-10-26T05:36:25.107Z"
+        }
+      },
+      {
+        "text": "guided",
+        "start_timestamp": {
+          "relative": 358.3837,
+          "absolute": "2025-10-26T05:36:25.107Z"
+        },
+        "end_timestamp": {
+          "relative": 358.7027,
+          "absolute": "2025-10-26T05:36:25.426Z"
+        }
+      },
+      {
+        "text": "setup",
+        "start_timestamp": {
+          "relative": 358.7027,
+          "absolute": "2025-10-26T05:36:25.426Z"
+        },
+        "end_timestamp": {
+          "relative": 359.1037,
+          "absolute": "2025-10-26T05:36:25.827Z"
+        }
+      },
+      {
+        "text": "wizard",
+        "start_timestamp": {
+          "relative": 359.1037,
+          "absolute": "2025-10-26T05:36:25.827Z"
+        },
+        "end_timestamp": {
+          "relative": 359.7037,
+          "absolute": "2025-10-26T05:36:26.427Z"
+        }
+      },
+      {
+        "text": "for",
+        "start_timestamp": {
+          "relative": 359.86368,
+          "absolute": "2025-10-26T05:36:26.587Z"
+        },
+        "end_timestamp": {
+          "relative": 360.14368,
+          "absolute": "2025-10-26T05:36:26.867Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 360.14368,
+          "absolute": "2025-10-26T05:36:26.867Z"
+        },
+        "end_timestamp": {
+          "relative": 360.30368,
+          "absolute": "2025-10-26T05:36:27.027Z"
+        }
+      },
+      {
+        "text": "Q1",
+        "start_timestamp": {
+          "relative": 360.30368,
+          "absolute": "2025-10-26T05:36:27.027Z"
+        },
+        "end_timestamp": {
+          "relative": 360.89767,
+          "absolute": "2025-10-26T05:36:27.621Z"
+        }
+      },
+      {
+        "text": "2000.",
+        "start_timestamp": {
+          "relative": 361.0297,
+          "absolute": "2025-10-26T05:36:27.753Z"
+        },
+        "end_timestamp": {
+          "relative": 361.6237,
+          "absolute": "2025-10-26T05:36:28.347Z"
+        }
+      },
+      {
+        "text": "For",
+        "start_timestamp": {
+          "relative": 363.2967,
+          "absolute": "2025-10-26T05:36:30.020Z"
+        },
+        "end_timestamp": {
+          "relative": 363.53668,
+          "absolute": "2025-10-26T05:36:30.260Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 363.53668,
+          "absolute": "2025-10-26T05:36:30.260Z"
+        },
+        "end_timestamp": {
+          "relative": 363.8567,
+          "absolute": "2025-10-26T05:36:30.580Z"
+        }
+      },
+      {
+        "text": "Q1",
+        "start_timestamp": {
+          "relative": 363.8567,
+          "absolute": "2025-10-26T05:36:30.580Z"
+        },
+        "end_timestamp": {
+          "relative": 364.5767,
+          "absolute": "2025-10-26T05:36:31.300Z"
+        }
+      },
+      {
+        "text": "2026",
+        "start_timestamp": {
+          "relative": 364.7367,
+          "absolute": "2025-10-26T05:36:31.460Z"
+        },
+        "end_timestamp": {
+          "relative": 365.4567,
+          "absolute": "2025-10-26T05:36:32.180Z"
+        }
+      },
+      {
+        "text": "launch",
+        "start_timestamp": {
+          "relative": 365.4567,
+          "absolute": "2025-10-26T05:36:32.180Z"
+        },
+        "end_timestamp": {
+          "relative": 365.8567,
+          "absolute": "2025-10-26T05:36:32.580Z"
+        }
+      },
+      {
+        "text": "phase,",
+        "start_timestamp": {
+          "relative": 365.8567,
+          "absolute": "2025-10-26T05:36:32.580Z"
+        },
+        "end_timestamp": {
+          "relative": 366.3367,
+          "absolute": "2025-10-26T05:36:33.060Z"
+        }
+      },
+      {
+        "text": "which",
+        "start_timestamp": {
+          "relative": 367.0567,
+          "absolute": "2025-10-26T05:36:33.780Z"
+        },
+        "end_timestamp": {
+          "relative": 367.37668,
+          "absolute": "2025-10-26T05:36:34.100Z"
+        }
+      },
+      {
+        "text": "will",
+        "start_timestamp": {
+          "relative": 367.37668,
+          "absolute": "2025-10-26T05:36:34.100Z"
+        },
+        "end_timestamp": {
+          "relative": 367.6167,
+          "absolute": "2025-10-26T05:36:34.340Z"
+        }
+      },
+      {
+        "text": "address",
+        "start_timestamp": {
+          "relative": 367.6167,
+          "absolute": "2025-10-26T05:36:34.340Z"
+        },
+        "end_timestamp": {
+          "relative": 367.93668,
+          "absolute": "2025-10-26T05:36:34.660Z"
+        }
+      },
+      {
+        "text": "those",
+        "start_timestamp": {
+          "relative": 368.1767,
+          "absolute": "2025-10-26T05:36:34.900Z"
+        },
+        "end_timestamp": {
+          "relative": 368.53668,
+          "absolute": "2025-10-26T05:36:35.260Z"
+        }
+      },
+      {
+        "text": "concerns",
+        "start_timestamp": {
+          "relative": 368.53668,
+          "absolute": "2025-10-26T05:36:35.260Z"
+        },
+        "end_timestamp": {
+          "relative": 369.09668,
+          "absolute": "2025-10-26T05:36:35.820Z"
+        }
+      },
+      {
+        "text": "entirely.",
+        "start_timestamp": {
+          "relative": 369.09668,
+          "absolute": "2025-10-26T05:36:35.820Z"
+        },
+        "end_timestamp": {
+          "relative": 369.7767,
+          "absolute": "2025-10-26T05:36:36.500Z"
+        }
+      },
+      {
+        "text": "For",
+        "start_timestamp": {
+          "relative": 370.4167,
+          "absolute": "2025-10-26T05:36:37.140Z"
+        },
+        "end_timestamp": {
+          "relative": 370.7367,
+          "absolute": "2025-10-26T05:36:37.460Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 370.7367,
+          "absolute": "2025-10-26T05:36:37.460Z"
+        },
+        "end_timestamp": {
+          "relative": 370.93668,
+          "absolute": "2025-10-26T05:36:37.660Z"
+        }
+      },
+      {
+        "text": "initial",
+        "start_timestamp": {
+          "relative": 370.93668,
+          "absolute": "2025-10-26T05:36:37.660Z"
+        },
+        "end_timestamp": {
+          "relative": 371.2967,
+          "absolute": "2025-10-26T05:36:38.020Z"
+        }
+      },
+      {
+        "text": "launch,",
+        "start_timestamp": {
+          "relative": 371.2967,
+          "absolute": "2025-10-26T05:36:38.020Z"
+        },
+        "end_timestamp": {
+          "relative": 371.6167,
+          "absolute": "2025-10-26T05:36:38.340Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 371.6167,
+          "absolute": "2025-10-26T05:36:38.340Z"
+        },
+        "end_timestamp": {
+          "relative": 371.8967,
+          "absolute": "2025-10-26T05:36:38.620Z"
+        }
+      },
+      {
+        "text": "focus",
+        "start_timestamp": {
+          "relative": 371.8967,
+          "absolute": "2025-10-26T05:36:38.620Z"
+        },
+        "end_timestamp": {
+          "relative": 372.1367,
+          "absolute": "2025-10-26T05:36:38.860Z"
+        }
+      },
+      {
+        "text": "is",
+        "start_timestamp": {
+          "relative": 372.1367,
+          "absolute": "2025-10-26T05:36:38.860Z"
+        },
+        "end_timestamp": {
+          "relative": 372.4167,
+          "absolute": "2025-10-26T05:36:39.140Z"
+        }
+      },
+      {
+        "text": "on",
+        "start_timestamp": {
+          "relative": 372.4167,
+          "absolute": "2025-10-26T05:36:39.140Z"
+        },
+        "end_timestamp": {
+          "relative": 372.65668,
+          "absolute": "2025-10-26T05:36:39.380Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 372.65668,
+          "absolute": "2025-10-26T05:36:39.380Z"
+        },
+        "end_timestamp": {
+          "relative": 372.8967,
+          "absolute": "2025-10-26T05:36:39.620Z"
+        }
+      },
+      {
+        "text": "power",
+        "start_timestamp": {
+          "relative": 372.8967,
+          "absolute": "2025-10-26T05:36:39.620Z"
+        },
+        "end_timestamp": {
+          "relative": 373.1767,
+          "absolute": "2025-10-26T05:36:39.900Z"
+        }
+      },
+      {
+        "text": "of",
+        "start_timestamp": {
+          "relative": 373.1767,
+          "absolute": "2025-10-26T05:36:39.900Z"
+        },
+        "end_timestamp": {
+          "relative": 373.4167,
+          "absolute": "2025-10-26T05:36:40.140Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 373.4167,
+          "absolute": "2025-10-26T05:36:40.140Z"
+        },
+        "end_timestamp": {
+          "relative": 373.5767,
+          "absolute": "2025-10-26T05:36:40.300Z"
+        }
+      },
+      {
+        "text": "insights,",
+        "start_timestamp": {
+          "relative": 373.5767,
+          "absolute": "2025-10-26T05:36:40.300Z"
+        },
+        "end_timestamp": {
+          "relative": 374.3367,
+          "absolute": "2025-10-26T05:36:41.060Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Gerald Villaran",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "tFcxYq79hD1Xsn62gMhBq95_3-PIWjo8UxWo3mLvKuM="
+        }
+      },
+      "is_host": true,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 384.25668,
+          "absolute": "2025-10-26T05:36:50.980Z"
+        },
+        "end_timestamp": {
+          "relative": 384.5767,
+          "absolute": "2025-10-26T05:36:51.300Z"
+        }
+      },
+      {
+        "text": "power",
+        "start_timestamp": {
+          "relative": 384.5767,
+          "absolute": "2025-10-26T05:36:51.300Z"
+        },
+        "end_timestamp": {
+          "relative": 384.8567,
+          "absolute": "2025-10-26T05:36:51.580Z"
+        }
+      },
+      {
+        "text": "of",
+        "start_timestamp": {
+          "relative": 384.8567,
+          "absolute": "2025-10-26T05:36:51.580Z"
+        },
+        "end_timestamp": {
+          "relative": 385.09668,
+          "absolute": "2025-10-26T05:36:51.820Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 385.09668,
+          "absolute": "2025-10-26T05:36:51.820Z"
+        },
+        "end_timestamp": {
+          "relative": 385.25668,
+          "absolute": "2025-10-26T05:36:51.980Z"
+        }
+      },
+      {
+        "text": "insights",
+        "start_timestamp": {
+          "relative": 385.25668,
+          "absolute": "2025-10-26T05:36:51.980Z"
+        },
+        "end_timestamp": {
+          "relative": 385.8567,
+          "absolute": "2025-10-26T05:36:52.580Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 385.8567,
+          "absolute": "2025-10-26T05:36:52.580Z"
+        },
+        "end_timestamp": {
+          "relative": 386.09668,
+          "absolute": "2025-10-26T05:36:52.820Z"
+        }
+      },
+      {
+        "text": "how",
+        "start_timestamp": {
+          "relative": 386.09668,
+          "absolute": "2025-10-26T05:36:52.820Z"
+        },
+        "end_timestamp": {
+          "relative": 386.37668,
+          "absolute": "2025-10-26T05:36:53.100Z"
+        }
+      },
+      {
+        "text": "fast",
+        "start_timestamp": {
+          "relative": 386.37668,
+          "absolute": "2025-10-26T05:36:53.100Z"
+        },
+        "end_timestamp": {
+          "relative": 386.81668,
+          "absolute": "2025-10-26T05:36:53.540Z"
+        }
+      },
+      {
+        "text": "we",
+        "start_timestamp": {
+          "relative": 388.0567,
+          "absolute": "2025-10-26T05:36:54.780Z"
+        },
+        "end_timestamp": {
+          "relative": 388.21667,
+          "absolute": "2025-10-26T05:36:54.940Z"
+        }
+      },
+      {
+        "text": "can",
+        "start_timestamp": {
+          "relative": 388.21667,
+          "absolute": "2025-10-26T05:36:54.940Z"
+        },
+        "end_timestamp": {
+          "relative": 388.53668,
+          "absolute": "2025-10-26T05:36:55.260Z"
+        }
+      },
+      {
+        "text": "deliver",
+        "start_timestamp": {
+          "relative": 388.53668,
+          "absolute": "2025-10-26T05:36:55.260Z"
+        },
+        "end_timestamp": {
+          "relative": 388.93668,
+          "absolute": "2025-10-26T05:36:55.660Z"
+        }
+      },
+      {
+        "text": "them.",
+        "start_timestamp": {
+          "relative": 389.0167,
+          "absolute": "2025-10-26T05:36:55.740Z"
+        },
+        "end_timestamp": {
+          "relative": 389.4167,
+          "absolute": "2025-10-26T05:36:56.140Z"
+        }
+      },
+      {
+        "text": "David,",
+        "start_timestamp": {
+          "relative": 389.81668,
+          "absolute": "2025-10-26T05:36:56.540Z"
+        },
+        "end_timestamp": {
+          "relative": 390.4567,
+          "absolute": "2025-10-26T05:36:57.180Z"
+        }
+      },
+      {
+        "text": "getting",
+        "start_timestamp": {
+          "relative": 390.4567,
+          "absolute": "2025-10-26T05:36:57.180Z"
+        },
+        "end_timestamp": {
+          "relative": 390.81668,
+          "absolute": "2025-10-26T05:36:57.540Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 390.81668,
+          "absolute": "2025-10-26T05:36:57.540Z"
+        },
+        "end_timestamp": {
+          "relative": 391.0567,
+          "absolute": "2025-10-26T05:36:57.780Z"
+        }
+      },
+      {
+        "text": "data",
+        "start_timestamp": {
+          "relative": 391.0567,
+          "absolute": "2025-10-26T05:36:57.780Z"
+        },
+        "end_timestamp": {
+          "relative": 391.2967,
+          "absolute": "2025-10-26T05:36:58.020Z"
+        }
+      },
+      {
+        "text": "validation",
+        "start_timestamp": {
+          "relative": 391.2967,
+          "absolute": "2025-10-26T05:36:58.020Z"
+        },
+        "end_timestamp": {
+          "relative": 391.93668,
+          "absolute": "2025-10-26T05:36:58.660Z"
+        }
+      },
+      {
+        "text": "smoothed",
+        "start_timestamp": {
+          "relative": 391.93668,
+          "absolute": "2025-10-26T05:36:58.660Z"
+        },
+        "end_timestamp": {
+          "relative": 392.4967,
+          "absolute": "2025-10-26T05:36:59.220Z"
+        }
+      },
+      {
+        "text": "out",
+        "start_timestamp": {
+          "relative": 392.4967,
+          "absolute": "2025-10-26T05:36:59.220Z"
+        },
+        "end_timestamp": {
+          "relative": 392.7367,
+          "absolute": "2025-10-26T05:36:59.460Z"
+        }
+      },
+      {
+        "text": "is",
+        "start_timestamp": {
+          "relative": 392.7367,
+          "absolute": "2025-10-26T05:36:59.460Z"
+        },
+        "end_timestamp": {
+          "relative": 393.09668,
+          "absolute": "2025-10-26T05:36:59.820Z"
+        }
+      },
+      {
+        "text": "paramount.",
+        "start_timestamp": {
+          "relative": 393.09668,
+          "absolute": "2025-10-26T05:36:59.820Z"
+        },
+        "end_timestamp": {
+          "relative": 393.81668,
+          "absolute": "2025-10-26T05:37:00.540Z"
+        }
+      },
+      {
+        "text": "Could",
+        "start_timestamp": {
+          "relative": 394.0567,
+          "absolute": "2025-10-26T05:37:00.780Z"
+        },
+        "end_timestamp": {
+          "relative": 394.3367,
+          "absolute": "2025-10-26T05:37:01.060Z"
+        }
+      },
+      {
+        "text": "you",
+        "start_timestamp": {
+          "relative": 394.3367,
+          "absolute": "2025-10-26T05:37:01.060Z"
+        },
+        "end_timestamp": {
+          "relative": 394.53668,
+          "absolute": "2025-10-26T05:37:01.260Z"
+        }
+      },
+      {
+        "text": "send",
+        "start_timestamp": {
+          "relative": 394.53668,
+          "absolute": "2025-10-26T05:37:01.260Z"
+        },
+        "end_timestamp": {
+          "relative": 394.8967,
+          "absolute": "2025-10-26T05:37:01.620Z"
+        }
+      },
+      {
+        "text": "me",
+        "start_timestamp": {
+          "relative": 394.8967,
+          "absolute": "2025-10-26T05:37:01.620Z"
+        },
+        "end_timestamp": {
+          "relative": 395.21667,
+          "absolute": "2025-10-26T05:37:01.940Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 395.21667,
+          "absolute": "2025-10-26T05:37:01.940Z"
+        },
+        "end_timestamp": {
+          "relative": 395.4967,
+          "absolute": "2025-10-26T05:37:02.220Z"
+        }
+      },
+      {
+        "text": "concise",
+        "start_timestamp": {
+          "relative": 395.4967,
+          "absolute": "2025-10-26T05:37:02.220Z"
+        },
+        "end_timestamp": {
+          "relative": 396.0567,
+          "absolute": "2025-10-26T05:37:02.780Z"
+        }
+      },
+      {
+        "text": "breakdown",
+        "start_timestamp": {
+          "relative": 396.0567,
+          "absolute": "2025-10-26T05:37:02.780Z"
+        },
+        "end_timestamp": {
+          "relative": 396.6967,
+          "absolute": "2025-10-26T05:37:03.420Z"
+        }
+      },
+      {
+        "text": "of",
+        "start_timestamp": {
+          "relative": 396.6967,
+          "absolute": "2025-10-26T05:37:03.420Z"
+        },
+        "end_timestamp": {
+          "relative": 396.8967,
+          "absolute": "2025-10-26T05:37:03.620Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 396.8967,
+          "absolute": "2025-10-26T05:37:03.620Z"
+        },
+        "end_timestamp": {
+          "relative": 397.0567,
+          "absolute": "2025-10-26T05:37:03.780Z"
+        }
+      },
+      {
+        "text": "three",
+        "start_timestamp": {
+          "relative": 397.0567,
+          "absolute": "2025-10-26T05:37:03.780Z"
+        },
+        "end_timestamp": {
+          "relative": 397.2967,
+          "absolute": "2025-10-26T05:37:04.020Z"
+        }
+      },
+      {
+        "text": "core",
+        "start_timestamp": {
+          "relative": 397.2967,
+          "absolute": "2025-10-26T05:37:04.020Z"
+        },
+        "end_timestamp": {
+          "relative": 397.7367,
+          "absolute": "2025-10-26T05:37:04.460Z"
+        }
+      },
+      {
+        "text": "technical",
+        "start_timestamp": {
+          "relative": 397.7367,
+          "absolute": "2025-10-26T05:37:04.460Z"
+        },
+        "end_timestamp": {
+          "relative": 398.1767,
+          "absolute": "2025-10-26T05:37:04.900Z"
+        }
+      },
+      {
+        "text": "dependencies",
+        "start_timestamp": {
+          "relative": 398.1767,
+          "absolute": "2025-10-26T05:37:04.900Z"
+        },
+        "end_timestamp": {
+          "relative": 398.8967,
+          "absolute": "2025-10-26T05:37:05.620Z"
+        }
+      },
+      {
+        "text": "by",
+        "start_timestamp": {
+          "relative": 398.8967,
+          "absolute": "2025-10-26T05:37:05.620Z"
+        },
+        "end_timestamp": {
+          "relative": 399.0567,
+          "absolute": "2025-10-26T05:37:05.780Z"
+        }
+      },
+      {
+        "text": "2pm",
+        "start_timestamp": {
+          "relative": 399.0567,
+          "absolute": "2025-10-26T05:37:05.780Z"
+        },
+        "end_timestamp": {
+          "relative": 399.6167,
+          "absolute": "2025-10-26T05:37:06.340Z"
+        }
+      },
+      {
+        "text": "today?",
+        "start_timestamp": {
+          "relative": 399.6167,
+          "absolute": "2025-10-26T05:37:06.340Z"
+        },
+        "end_timestamp": {
+          "relative": 399.97668,
+          "absolute": "2025-10-26T05:37:06.700Z"
+        }
+      },
+      {
+        "text": "I",
+        "start_timestamp": {
+          "relative": 401.0167,
+          "absolute": "2025-10-26T05:37:07.740Z"
+        },
+        "end_timestamp": {
+          "relative": 401.2967,
+          "absolute": "2025-10-26T05:37:08.020Z"
+        }
+      },
+      {
+        "text": "need",
+        "start_timestamp": {
+          "relative": 401.2967,
+          "absolute": "2025-10-26T05:37:08.020Z"
+        },
+        "end_timestamp": {
+          "relative": 401.4567,
+          "absolute": "2025-10-26T05:37:08.180Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 401.4567,
+          "absolute": "2025-10-26T05:37:08.180Z"
+        },
+        "end_timestamp": {
+          "relative": 401.6167,
+          "absolute": "2025-10-26T05:37:08.340Z"
+        }
+      },
+      {
+        "text": "understand",
+        "start_timestamp": {
+          "relative": 401.6167,
+          "absolute": "2025-10-26T05:37:08.340Z"
+        },
+        "end_timestamp": {
+          "relative": 401.8967,
+          "absolute": "2025-10-26T05:37:08.620Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 401.97668,
+          "absolute": "2025-10-26T05:37:08.700Z"
+        },
+        "end_timestamp": {
+          "relative": 402.25668,
+          "absolute": "2025-10-26T05:37:08.980Z"
+        }
+      },
+      {
+        "text": "risk.",
+        "start_timestamp": {
+          "relative": 402.25668,
+          "absolute": "2025-10-26T05:37:08.980Z"
+        },
+        "end_timestamp": {
+          "relative": 402.53668,
+          "absolute": "2025-10-26T05:37:09.260Z"
+        }
+      },
+      {
+        "text": "I",
+        "start_timestamp": {
+          "relative": 403.3367,
+          "absolute": "2025-10-26T05:37:10.060Z"
+        },
+        "end_timestamp": {
+          "relative": 403.6157,
+          "absolute": "2025-10-26T05:37:10.339Z"
+        }
+      },
+      {
+        "text": "need",
+        "start_timestamp": {
+          "relative": 403.6157,
+          "absolute": "2025-10-26T05:37:10.339Z"
+        },
+        "end_timestamp": {
+          "relative": 403.8567,
+          "absolute": "2025-10-26T05:37:10.580Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 403.8567,
+          "absolute": "2025-10-26T05:37:10.580Z"
+        },
+        "end_timestamp": {
+          "relative": 404.1367,
+          "absolute": "2025-10-26T05:37:10.860Z"
+        }
+      },
+      {
+        "text": "understand",
+        "start_timestamp": {
+          "relative": 404.1367,
+          "absolute": "2025-10-26T05:37:10.860Z"
+        },
+        "end_timestamp": {
+          "relative": 404.4567,
+          "absolute": "2025-10-26T05:37:11.180Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 404.6167,
+          "absolute": "2025-10-26T05:37:11.340Z"
+        },
+        "end_timestamp": {
+          "relative": 404.97668,
+          "absolute": "2025-10-26T05:37:11.700Z"
+        }
+      },
+      {
+        "text": "true",
+        "start_timestamp": {
+          "relative": 404.97668,
+          "absolute": "2025-10-26T05:37:11.700Z"
+        },
+        "end_timestamp": {
+          "relative": 405.4567,
+          "absolute": "2025-10-26T05:37:12.180Z"
+        }
+      },
+      {
+        "text": "risk",
+        "start_timestamp": {
+          "relative": 405.4567,
+          "absolute": "2025-10-26T05:37:12.180Z"
+        },
+        "end_timestamp": {
+          "relative": 405.81668,
+          "absolute": "2025-10-26T05:37:12.540Z"
+        }
+      },
+      {
+        "text": "profile.",
+        "start_timestamp": {
+          "relative": 406.1367,
+          "absolute": "2025-10-26T05:37:12.860Z"
+        },
+        "end_timestamp": {
+          "relative": 406.7767,
+          "absolute": "2025-10-26T05:37:13.500Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 300,
+      "name": "David",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": null
+        }
+      },
+      "is_host": false,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Will",
+        "start_timestamp": {
+          "relative": 417.90668,
+          "absolute": "2025-10-26T05:37:24.630Z"
+        },
+        "end_timestamp": {
+          "relative": 418.06668,
+          "absolute": "2025-10-26T05:37:24.790Z"
+        }
+      },
+      {
+        "text": "do,",
+        "start_timestamp": {
+          "relative": 418.06668,
+          "absolute": "2025-10-26T05:37:24.790Z"
+        },
+        "end_timestamp": {
+          "relative": 418.3067,
+          "absolute": "2025-10-26T05:37:25.030Z"
+        }
+      },
+      {
+        "text": "Elena.",
+        "start_timestamp": {
+          "relative": 418.3067,
+          "absolute": "2025-10-26T05:37:25.030Z"
+        },
+        "end_timestamp": {
+          "relative": 419.0267,
+          "absolute": "2025-10-26T05:37:25.750Z"
+        }
+      },
+      {
+        "text": "Three",
+        "start_timestamp": {
+          "relative": 419.50668,
+          "absolute": "2025-10-26T05:37:26.230Z"
+        },
+        "end_timestamp": {
+          "relative": 419.8667,
+          "absolute": "2025-10-26T05:37:26.590Z"
+        }
+      },
+      {
+        "text": "core",
+        "start_timestamp": {
+          "relative": 419.8667,
+          "absolute": "2025-10-26T05:37:26.590Z"
+        },
+        "end_timestamp": {
+          "relative": 420.2667,
+          "absolute": "2025-10-26T05:37:26.990Z"
+        }
+      },
+      {
+        "text": "dependencies,",
+        "start_timestamp": {
+          "relative": 420.2667,
+          "absolute": "2025-10-26T05:37:26.990Z"
+        },
+        "end_timestamp": {
+          "relative": 420.9467,
+          "absolute": "2025-10-26T05:37:27.670Z"
+        }
+      },
+      {
+        "text": "clear",
+        "start_timestamp": {
+          "relative": 421.2667,
+          "absolute": "2025-10-26T05:37:27.990Z"
+        },
+        "end_timestamp": {
+          "relative": 421.62668,
+          "absolute": "2025-10-26T05:37:28.350Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 421.62668,
+          "absolute": "2025-10-26T05:37:28.350Z"
+        },
+        "end_timestamp": {
+          "relative": 421.90668,
+          "absolute": "2025-10-26T05:37:28.630Z"
+        }
+      },
+      {
+        "text": "concise",
+        "start_timestamp": {
+          "relative": 421.90668,
+          "absolute": "2025-10-26T05:37:28.630Z"
+        },
+        "end_timestamp": {
+          "relative": 422.3867,
+          "absolute": "2025-10-26T05:37:29.110Z"
+        }
+      },
+      {
+        "text": "by",
+        "start_timestamp": {
+          "relative": 422.3867,
+          "absolute": "2025-10-26T05:37:29.110Z"
+        },
+        "end_timestamp": {
+          "relative": 422.62668,
+          "absolute": "2025-10-26T05:37:29.350Z"
+        }
+      },
+      {
+        "text": "2pm",
+        "start_timestamp": {
+          "relative": 422.62668,
+          "absolute": "2025-10-26T05:37:29.350Z"
+        },
+        "end_timestamp": {
+          "relative": 423.2667,
+          "absolute": "2025-10-26T05:37:29.990Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Gerald Villaran",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "tFcxYq79hD1Xsn62gMhBq95_3-PIWjo8UxWo3mLvKuM="
+        }
+      },
+      "is_host": true,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Sarah.",
+        "start_timestamp": {
+          "relative": 431.4267,
+          "absolute": "2025-10-26T05:37:38.150Z"
+        },
+        "end_timestamp": {
+          "relative": 432.06668,
+          "absolute": "2025-10-26T05:37:38.790Z"
+        }
+      },
+      {
+        "text": "On",
+        "start_timestamp": {
+          "relative": 432.06668,
+          "absolute": "2025-10-26T05:37:38.790Z"
+        },
+        "end_timestamp": {
+          "relative": 432.2667,
+          "absolute": "2025-10-26T05:37:38.990Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 432.2667,
+          "absolute": "2025-10-26T05:37:38.990Z"
+        },
+        "end_timestamp": {
+          "relative": 432.4267,
+          "absolute": "2025-10-26T05:37:39.150Z"
+        }
+      },
+      {
+        "text": "narrative,",
+        "start_timestamp": {
+          "relative": 432.4267,
+          "absolute": "2025-10-26T05:37:39.150Z"
+        },
+        "end_timestamp": {
+          "relative": 433.0267,
+          "absolute": "2025-10-26T05:37:39.750Z"
+        }
+      },
+      {
+        "text": "I'm",
+        "start_timestamp": {
+          "relative": 433.0267,
+          "absolute": "2025-10-26T05:37:39.750Z"
+        },
+        "end_timestamp": {
+          "relative": 433.4267,
+          "absolute": "2025-10-26T05:37:40.150Z"
+        }
+      },
+      {
+        "text": "keen",
+        "start_timestamp": {
+          "relative": 433.4267,
+          "absolute": "2025-10-26T05:37:40.150Z"
+        },
+        "end_timestamp": {
+          "relative": 433.7067,
+          "absolute": "2025-10-26T05:37:40.430Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 433.7067,
+          "absolute": "2025-10-26T05:37:40.430Z"
+        },
+        "end_timestamp": {
+          "relative": 433.90668,
+          "absolute": "2025-10-26T05:37:40.630Z"
+        }
+      },
+      {
+        "text": "highlight",
+        "start_timestamp": {
+          "relative": 433.90668,
+          "absolute": "2025-10-26T05:37:40.630Z"
+        },
+        "end_timestamp": {
+          "relative": 434.3067,
+          "absolute": "2025-10-26T05:37:41.030Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 434.3067,
+          "absolute": "2025-10-26T05:37:41.030Z"
+        },
+        "end_timestamp": {
+          "relative": 434.5467,
+          "absolute": "2025-10-26T05:37:41.270Z"
+        }
+      },
+      {
+        "text": "ethical",
+        "start_timestamp": {
+          "relative": 434.5467,
+          "absolute": "2025-10-26T05:37:41.270Z"
+        },
+        "end_timestamp": {
+          "relative": 435.0267,
+          "absolute": "2025-10-26T05:37:41.750Z"
+        }
+      },
+      {
+        "text": "AI",
+        "start_timestamp": {
+          "relative": 435.0267,
+          "absolute": "2025-10-26T05:37:41.750Z"
+        },
+        "end_timestamp": {
+          "relative": 435.5867,
+          "absolute": "2025-10-26T05:37:42.310Z"
+        }
+      },
+      {
+        "text": "angle.",
+        "start_timestamp": {
+          "relative": 435.5867,
+          "absolute": "2025-10-26T05:37:42.310Z"
+        },
+        "end_timestamp": {
+          "relative": 436.1467,
+          "absolute": "2025-10-26T05:37:42.870Z"
+        }
+      },
+      {
+        "text": "Our",
+        "start_timestamp": {
+          "relative": 436.3067,
+          "absolute": "2025-10-26T05:37:43.030Z"
+        },
+        "end_timestamp": {
+          "relative": 436.62668,
+          "absolute": "2025-10-26T05:37:43.350Z"
+        }
+      },
+      {
+        "text": "commitment",
+        "start_timestamp": {
+          "relative": 436.62668,
+          "absolute": "2025-10-26T05:37:43.350Z"
+        },
+        "end_timestamp": {
+          "relative": 437.1467,
+          "absolute": "2025-10-26T05:37:43.870Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 437.1467,
+          "absolute": "2025-10-26T05:37:43.870Z"
+        },
+        "end_timestamp": {
+          "relative": 437.3067,
+          "absolute": "2025-10-26T05:37:44.030Z"
+        }
+      },
+      {
+        "text": "bias",
+        "start_timestamp": {
+          "relative": 437.3067,
+          "absolute": "2025-10-26T05:37:44.030Z"
+        },
+        "end_timestamp": {
+          "relative": 437.7067,
+          "absolute": "2025-10-26T05:37:44.430Z"
+        }
+      },
+      {
+        "text": "reduction",
+        "start_timestamp": {
+          "relative": 437.7067,
+          "absolute": "2025-10-26T05:37:44.430Z"
+        },
+        "end_timestamp": {
+          "relative": 438.18668,
+          "absolute": "2025-10-26T05:37:44.910Z"
+        }
+      },
+      {
+        "text": "in",
+        "start_timestamp": {
+          "relative": 438.18668,
+          "absolute": "2025-10-26T05:37:44.910Z"
+        },
+        "end_timestamp": {
+          "relative": 438.34668,
+          "absolute": "2025-10-26T05:37:45.070Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 438.34668,
+          "absolute": "2025-10-26T05:37:45.070Z"
+        },
+        "end_timestamp": {
+          "relative": 438.50668,
+          "absolute": "2025-10-26T05:37:45.230Z"
+        }
+      },
+      {
+        "text": "model.",
+        "start_timestamp": {
+          "relative": 438.50668,
+          "absolute": "2025-10-26T05:37:45.230Z"
+        },
+        "end_timestamp": {
+          "relative": 438.8667,
+          "absolute": "2025-10-26T05:37:45.590Z"
+        }
+      },
+      {
+        "text": "Is",
+        "start_timestamp": {
+          "relative": 439.34668,
+          "absolute": "2025-10-26T05:37:46.070Z"
+        },
+        "end_timestamp": {
+          "relative": 439.5867,
+          "absolute": "2025-10-26T05:37:46.310Z"
+        }
+      },
+      {
+        "text": "that",
+        "start_timestamp": {
+          "relative": 439.5867,
+          "absolute": "2025-10-26T05:37:46.310Z"
+        },
+        "end_timestamp": {
+          "relative": 439.9467,
+          "absolute": "2025-10-26T05:37:46.670Z"
+        }
+      },
+      {
+        "text": "part",
+        "start_timestamp": {
+          "relative": 439.9467,
+          "absolute": "2025-10-26T05:37:46.670Z"
+        },
+        "end_timestamp": {
+          "relative": 440.18668,
+          "absolute": "2025-10-26T05:37:46.910Z"
+        }
+      },
+      {
+        "text": "of",
+        "start_timestamp": {
+          "relative": 440.18668,
+          "absolute": "2025-10-26T05:37:46.910Z"
+        },
+        "end_timestamp": {
+          "relative": 440.3067,
+          "absolute": "2025-10-26T05:37:47.030Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 440.3067,
+          "absolute": "2025-10-26T05:37:47.030Z"
+        },
+        "end_timestamp": {
+          "relative": 440.46667,
+          "absolute": "2025-10-26T05:37:47.190Z"
+        }
+      },
+      {
+        "text": "NLP",
+        "start_timestamp": {
+          "relative": 440.46667,
+          "absolute": "2025-10-26T05:37:47.190Z"
+        },
+        "end_timestamp": {
+          "relative": 440.9467,
+          "absolute": "2025-10-26T05:37:47.670Z"
+        }
+      },
+      {
+        "text": "for",
+        "start_timestamp": {
+          "relative": 440.9467,
+          "absolute": "2025-10-26T05:37:47.670Z"
+        },
+        "end_timestamp": {
+          "relative": 441.18668,
+          "absolute": "2025-10-26T05:37:47.910Z"
+        }
+      },
+      {
+        "text": "everyone",
+        "start_timestamp": {
+          "relative": 441.18668,
+          "absolute": "2025-10-26T05:37:47.910Z"
+        },
+        "end_timestamp": {
+          "relative": 441.50668,
+          "absolute": "2025-10-26T05:37:48.230Z"
+        }
+      },
+      {
+        "text": "message?",
+        "start_timestamp": {
+          "relative": 441.6667,
+          "absolute": "2025-10-26T05:37:48.390Z"
+        },
+        "end_timestamp": {
+          "relative": 442.22668,
+          "absolute": "2025-10-26T05:37:48.950Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 200,
+      "name": "Charlie Mike V",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "xbiD5u-u665uOIz-eJmCAQKDgI9A-3WCKuB_F22OpyQ="
+        }
+      },
+      "is_host": false,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Yes,",
+        "start_timestamp": {
+          "relative": 453.0267,
+          "absolute": "2025-10-26T05:37:59.750Z"
+        },
+        "end_timestamp": {
+          "relative": 453.46667,
+          "absolute": "2025-10-26T05:38:00.190Z"
+        }
+      },
+      {
+        "text": "completely.",
+        "start_timestamp": {
+          "relative": 453.46667,
+          "absolute": "2025-10-26T05:38:00.190Z"
+        },
+        "end_timestamp": {
+          "relative": 454.1467,
+          "absolute": "2025-10-26T05:38:00.870Z"
+        }
+      },
+      {
+        "text": "We",
+        "start_timestamp": {
+          "relative": 454.22668,
+          "absolute": "2025-10-26T05:38:00.950Z"
+        },
+        "end_timestamp": {
+          "relative": 454.50668,
+          "absolute": "2025-10-26T05:38:01.230Z"
+        }
+      },
+      {
+        "text": "have",
+        "start_timestamp": {
+          "relative": 454.50668,
+          "absolute": "2025-10-26T05:38:01.230Z"
+        },
+        "end_timestamp": {
+          "relative": 454.6667,
+          "absolute": "2025-10-26T05:38:01.390Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 454.6667,
+          "absolute": "2025-10-26T05:38:01.390Z"
+        },
+        "end_timestamp": {
+          "relative": 454.94568,
+          "absolute": "2025-10-26T05:38:01.669Z"
+        }
+      },
+      {
+        "text": "section",
+        "start_timestamp": {
+          "relative": 454.94568,
+          "absolute": "2025-10-26T05:38:01.669Z"
+        },
+        "end_timestamp": {
+          "relative": 455.50668,
+          "absolute": "2025-10-26T05:38:02.230Z"
+        }
+      },
+      {
+        "text": "dedicated",
+        "start_timestamp": {
+          "relative": 455.50668,
+          "absolute": "2025-10-26T05:38:02.230Z"
+        },
+        "end_timestamp": {
+          "relative": 456.06668,
+          "absolute": "2025-10-26T05:38:02.790Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 456.06668,
+          "absolute": "2025-10-26T05:38:02.790Z"
+        },
+        "end_timestamp": {
+          "relative": 456.2667,
+          "absolute": "2025-10-26T05:38:02.990Z"
+        }
+      },
+      {
+        "text": "our",
+        "start_timestamp": {
+          "relative": 456.2667,
+          "absolute": "2025-10-26T05:38:02.990Z"
+        },
+        "end_timestamp": {
+          "relative": 456.5467,
+          "absolute": "2025-10-26T05:38:03.270Z"
+        }
+      },
+      {
+        "text": "training,",
+        "start_timestamp": {
+          "relative": 456.5467,
+          "absolute": "2025-10-26T05:38:03.270Z"
+        },
+        "end_timestamp": {
+          "relative": 456.9867,
+          "absolute": "2025-10-26T05:38:03.710Z"
+        }
+      },
+      {
+        "text": "data",
+        "start_timestamp": {
+          "relative": 456.9867,
+          "absolute": "2025-10-26T05:38:03.710Z"
+        },
+        "end_timestamp": {
+          "relative": 457.3067,
+          "absolute": "2025-10-26T05:38:04.030Z"
+        }
+      },
+      {
+        "text": "methodology",
+        "start_timestamp": {
+          "relative": 457.3067,
+          "absolute": "2025-10-26T05:38:04.030Z"
+        },
+        "end_timestamp": {
+          "relative": 457.9867,
+          "absolute": "2025-10-26T05:38:04.710Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 458.46667,
+          "absolute": "2025-10-26T05:38:05.190Z"
+        },
+        "end_timestamp": {
+          "relative": 458.8667,
+          "absolute": "2025-10-26T05:38:05.590Z"
+        }
+      },
+      {
+        "text": "our",
+        "start_timestamp": {
+          "relative": 458.9467,
+          "absolute": "2025-10-26T05:38:05.670Z"
+        },
+        "end_timestamp": {
+          "relative": 459.3067,
+          "absolute": "2025-10-26T05:38:06.030Z"
+        }
+      },
+      {
+        "text": "fairness",
+        "start_timestamp": {
+          "relative": 459.3067,
+          "absolute": "2025-10-26T05:38:06.030Z"
+        },
+        "end_timestamp": {
+          "relative": 459.8267,
+          "absolute": "2025-10-26T05:38:06.550Z"
+        }
+      },
+      {
+        "text": "in",
+        "start_timestamp": {
+          "relative": 459.8267,
+          "absolute": "2025-10-26T05:38:06.550Z"
+        },
+        "end_timestamp": {
+          "relative": 460.0267,
+          "absolute": "2025-10-26T05:38:06.750Z"
+        }
+      },
+      {
+        "text": "AI",
+        "start_timestamp": {
+          "relative": 460.0267,
+          "absolute": "2025-10-26T05:38:06.750Z"
+        },
+        "end_timestamp": {
+          "relative": 460.50668,
+          "absolute": "2025-10-26T05:38:07.230Z"
+        }
+      },
+      {
+        "text": "internal",
+        "start_timestamp": {
+          "relative": 460.50668,
+          "absolute": "2025-10-26T05:38:07.230Z"
+        },
+        "end_timestamp": {
+          "relative": 460.9867,
+          "absolute": "2025-10-26T05:38:07.710Z"
+        }
+      },
+      {
+        "text": "audit.",
+        "start_timestamp": {
+          "relative": 460.9867,
+          "absolute": "2025-10-26T05:38:07.710Z"
+        },
+        "end_timestamp": {
+          "relative": 461.5867,
+          "absolute": "2025-10-26T05:38:08.310Z"
+        }
+      },
+      {
+        "text": "It's",
+        "start_timestamp": {
+          "relative": 461.90668,
+          "absolute": "2025-10-26T05:38:08.630Z"
+        },
+        "end_timestamp": {
+          "relative": 462.3067,
+          "absolute": "2025-10-26T05:38:09.030Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 462.3067,
+          "absolute": "2025-10-26T05:38:09.030Z"
+        },
+        "end_timestamp": {
+          "relative": 462.3867,
+          "absolute": "2025-10-26T05:38:09.110Z"
+        }
+      },
+      {
+        "text": "huge",
+        "start_timestamp": {
+          "relative": 462.3867,
+          "absolute": "2025-10-26T05:38:09.110Z"
+        },
+        "end_timestamp": {
+          "relative": 462.7067,
+          "absolute": "2025-10-26T05:38:09.430Z"
+        }
+      },
+      {
+        "text": "difference.",
+        "start_timestamp": {
+          "relative": 462.7067,
+          "absolute": "2025-10-26T05:38:09.430Z"
+        },
+        "end_timestamp": {
+          "relative": 463.4267,
+          "absolute": "2025-10-26T05:38:10.150Z"
+        }
+      },
+      {
+        "text": "It's",
+        "start_timestamp": {
+          "relative": 463.90668,
+          "absolute": "2025-10-26T05:38:10.630Z"
+        },
+        "end_timestamp": {
+          "relative": 464.2667,
+          "absolute": "2025-10-26T05:38:10.990Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 464.2667,
+          "absolute": "2025-10-26T05:38:10.990Z"
+        },
+        "end_timestamp": {
+          "relative": 464.3867,
+          "absolute": "2025-10-26T05:38:11.110Z"
+        }
+      },
+      {
+        "text": "huge",
+        "start_timestamp": {
+          "relative": 464.3867,
+          "absolute": "2025-10-26T05:38:11.110Z"
+        },
+        "end_timestamp": {
+          "relative": 464.7067,
+          "absolute": "2025-10-26T05:38:11.430Z"
+        }
+      },
+      {
+        "text": "differentiator,",
+        "start_timestamp": {
+          "relative": 464.7067,
+          "absolute": "2025-10-26T05:38:11.430Z"
+        },
+        "end_timestamp": {
+          "relative": 465.90668,
+          "absolute": "2025-10-26T05:38:12.630Z"
+        }
+      },
+      {
+        "text": "especially",
+        "start_timestamp": {
+          "relative": 466.43668,
+          "absolute": "2025-10-26T05:38:13.160Z"
+        },
+        "end_timestamp": {
+          "relative": 466.6767,
+          "absolute": "2025-10-26T05:38:13.400Z"
+        }
+      },
+      {
+        "text": "against",
+        "start_timestamp": {
+          "relative": 466.9167,
+          "absolute": "2025-10-26T05:38:13.640Z"
+        },
+        "end_timestamp": {
+          "relative": 467.31668,
+          "absolute": "2025-10-26T05:38:14.040Z"
+        }
+      },
+      {
+        "text": "competitors",
+        "start_timestamp": {
+          "relative": 467.6367,
+          "absolute": "2025-10-26T05:38:14.360Z"
+        },
+        "end_timestamp": {
+          "relative": 468.3567,
+          "absolute": "2025-10-26T05:38:15.080Z"
+        }
+      },
+      {
+        "text": "like",
+        "start_timestamp": {
+          "relative": 468.3567,
+          "absolute": "2025-10-26T05:38:15.080Z"
+        },
+        "end_timestamp": {
+          "relative": 468.5567,
+          "absolute": "2025-10-26T05:38:15.280Z"
+        }
+      },
+      {
+        "text": "Lexicorp",
+        "start_timestamp": {
+          "relative": 468.5567,
+          "absolute": "2025-10-26T05:38:15.280Z"
+        },
+        "end_timestamp": {
+          "relative": 469.47668,
+          "absolute": "2025-10-26T05:38:16.200Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 469.47668,
+          "absolute": "2025-10-26T05:38:16.200Z"
+        },
+        "end_timestamp": {
+          "relative": 469.71667,
+          "absolute": "2025-10-26T05:38:16.440Z"
+        }
+      },
+      {
+        "text": "Insight",
+        "start_timestamp": {
+          "relative": 469.71667,
+          "absolute": "2025-10-26T05:38:16.440Z"
+        },
+        "end_timestamp": {
+          "relative": 470.1967,
+          "absolute": "2025-10-26T05:38:16.920Z"
+        }
+      },
+      {
+        "text": "Gen.",
+        "start_timestamp": {
+          "relative": 470.1967,
+          "absolute": "2025-10-26T05:38:16.920Z"
+        },
+        "end_timestamp": {
+          "relative": 470.5167,
+          "absolute": "2025-10-26T05:38:17.240Z"
+        }
+      },
+      {
+        "text": "We'll",
+        "start_timestamp": {
+          "relative": 471.15668,
+          "absolute": "2025-10-26T05:38:17.880Z"
+        },
+        "end_timestamp": {
+          "relative": 471.5167,
+          "absolute": "2025-10-26T05:38:18.240Z"
+        }
+      },
+      {
+        "text": "use",
+        "start_timestamp": {
+          "relative": 471.5167,
+          "absolute": "2025-10-26T05:38:18.240Z"
+        },
+        "end_timestamp": {
+          "relative": 471.6767,
+          "absolute": "2025-10-26T05:38:18.400Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 471.6767,
+          "absolute": "2025-10-26T05:38:18.400Z"
+        },
+        "end_timestamp": {
+          "relative": 471.87668,
+          "absolute": "2025-10-26T05:38:18.600Z"
+        }
+      },
+      {
+        "text": "phase.",
+        "start_timestamp": {
+          "relative": 471.87668,
+          "absolute": "2025-10-26T05:38:18.600Z"
+        },
+        "end_timestamp": {
+          "relative": 472.2767,
+          "absolute": "2025-10-26T05:38:19Z"
+        }
+      },
+      {
+        "text": "We'll",
+        "start_timestamp": {
+          "relative": 472.75668,
+          "absolute": "2025-10-26T05:38:19.480Z"
+        },
+        "end_timestamp": {
+          "relative": 473.15668,
+          "absolute": "2025-10-26T05:38:19.880Z"
+        }
+      },
+      {
+        "text": "use",
+        "start_timestamp": {
+          "relative": 473.15668,
+          "absolute": "2025-10-26T05:38:19.880Z"
+        },
+        "end_timestamp": {
+          "relative": 473.43668,
+          "absolute": "2025-10-26T05:38:20.160Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 473.43668,
+          "absolute": "2025-10-26T05:38:20.160Z"
+        },
+        "end_timestamp": {
+          "relative": 473.71667,
+          "absolute": "2025-10-26T05:38:20.440Z"
+        }
+      },
+      {
+        "text": "phrase",
+        "start_timestamp": {
+          "relative": 473.71667,
+          "absolute": "2025-10-26T05:38:20.440Z"
+        },
+        "end_timestamp": {
+          "relative": 474.1967,
+          "absolute": "2025-10-26T05:38:20.920Z"
+        }
+      },
+      {
+        "text": "ethically",
+        "start_timestamp": {
+          "relative": 474.6767,
+          "absolute": "2025-10-26T05:38:21.400Z"
+        },
+        "end_timestamp": {
+          "relative": 475.31668,
+          "absolute": "2025-10-26T05:38:22.040Z"
+        }
+      },
+      {
+        "text": "sourced",
+        "start_timestamp": {
+          "relative": 475.31668,
+          "absolute": "2025-10-26T05:38:22.040Z"
+        },
+        "end_timestamp": {
+          "relative": 475.8367,
+          "absolute": "2025-10-26T05:38:22.560Z"
+        }
+      },
+      {
+        "text": "AI",
+        "start_timestamp": {
+          "relative": 475.8367,
+          "absolute": "2025-10-26T05:38:22.560Z"
+        },
+        "end_timestamp": {
+          "relative": 476.3967,
+          "absolute": "2025-10-26T05:38:23.120Z"
+        }
+      },
+      {
+        "text": "insights",
+        "start_timestamp": {
+          "relative": 476.3967,
+          "absolute": "2025-10-26T05:38:23.120Z"
+        },
+        "end_timestamp": {
+          "relative": 477.0767,
+          "absolute": "2025-10-26T05:38:23.800Z"
+        }
+      },
+      {
+        "text": "in",
+        "start_timestamp": {
+          "relative": 477.2367,
+          "absolute": "2025-10-26T05:38:23.960Z"
+        },
+        "end_timestamp": {
+          "relative": 477.5567,
+          "absolute": "2025-10-26T05:38:24.280Z"
+        }
+      },
+      {
+        "text": "all",
+        "start_timestamp": {
+          "relative": 477.5567,
+          "absolute": "2025-10-26T05:38:24.280Z"
+        },
+        "end_timestamp": {
+          "relative": 477.8367,
+          "absolute": "2025-10-26T05:38:24.560Z"
+        }
+      },
+      {
+        "text": "press",
+        "start_timestamp": {
+          "relative": 477.8367,
+          "absolute": "2025-10-26T05:38:24.560Z"
+        },
+        "end_timestamp": {
+          "relative": 478.1967,
+          "absolute": "2025-10-26T05:38:24.920Z"
+        }
+      },
+      {
+        "text": "releases",
+        "start_timestamp": {
+          "relative": 478.1967,
+          "absolute": "2025-10-26T05:38:24.920Z"
+        },
+        "end_timestamp": {
+          "relative": 478.87668,
+          "absolute": "2025-10-26T05:38:25.600Z"
+        }
+      },
+      {
+        "text": "starting",
+        "start_timestamp": {
+          "relative": 478.87668,
+          "absolute": "2025-10-26T05:38:25.600Z"
+        },
+        "end_timestamp": {
+          "relative": 479.31668,
+          "absolute": "2025-10-26T05:38:26.040Z"
+        }
+      },
+      {
+        "text": "next",
+        "start_timestamp": {
+          "relative": 479.31668,
+          "absolute": "2025-10-26T05:38:26.040Z"
+        },
+        "end_timestamp": {
+          "relative": 479.59668,
+          "absolute": "2025-10-26T05:38:26.320Z"
+        }
+      },
+      {
+        "text": "week.",
+        "start_timestamp": {
+          "relative": 479.59668,
+          "absolute": "2025-10-26T05:38:26.320Z"
+        },
+        "end_timestamp": {
+          "relative": 479.9567,
+          "absolute": "2025-10-26T05:38:26.680Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 100,
+      "name": "Gerald Villaran",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "tFcxYq79hD1Xsn62gMhBq95_3-PIWjo8UxWo3mLvKuM="
+        }
+      },
+      "is_host": true,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Excellent.",
+        "start_timestamp": {
+          "relative": 489.15668,
+          "absolute": "2025-10-26T05:38:35.880Z"
+        },
+        "end_timestamp": {
+          "relative": 489.87668,
+          "absolute": "2025-10-26T05:38:36.600Z"
+        }
+      },
+      {
+        "text": "Next",
+        "start_timestamp": {
+          "relative": 490.59668,
+          "absolute": "2025-10-26T05:38:37.320Z"
+        },
+        "end_timestamp": {
+          "relative": 490.9967,
+          "absolute": "2025-10-26T05:38:37.720Z"
+        }
+      },
+      {
+        "text": "steps.",
+        "start_timestamp": {
+          "relative": 490.9967,
+          "absolute": "2025-10-26T05:38:37.720Z"
+        },
+        "end_timestamp": {
+          "relative": 491.6367,
+          "absolute": "2025-10-26T05:38:38.360Z"
+        }
+      },
+      {
+        "text": "David",
+        "start_timestamp": {
+          "relative": 491.71667,
+          "absolute": "2025-10-26T05:38:38.440Z"
+        },
+        "end_timestamp": {
+          "relative": 492.2367,
+          "absolute": "2025-10-26T05:38:38.960Z"
+        }
+      },
+      {
+        "text": "sends",
+        "start_timestamp": {
+          "relative": 492.2367,
+          "absolute": "2025-10-26T05:38:38.960Z"
+        },
+        "end_timestamp": {
+          "relative": 492.59668,
+          "absolute": "2025-10-26T05:38:39.320Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 492.59668,
+          "absolute": "2025-10-26T05:38:39.320Z"
+        },
+        "end_timestamp": {
+          "relative": 492.7967,
+          "absolute": "2025-10-26T05:38:39.520Z"
+        }
+      },
+      {
+        "text": "dependency",
+        "start_timestamp": {
+          "relative": 492.7967,
+          "absolute": "2025-10-26T05:38:39.520Z"
+        },
+        "end_timestamp": {
+          "relative": 493.3967,
+          "absolute": "2025-10-26T05:38:40.120Z"
+        }
+      },
+      {
+        "text": "report",
+        "start_timestamp": {
+          "relative": 493.3967,
+          "absolute": "2025-10-26T05:38:40.120Z"
+        },
+        "end_timestamp": {
+          "relative": 493.7967,
+          "absolute": "2025-10-26T05:38:40.520Z"
+        }
+      },
+      {
+        "text": "by",
+        "start_timestamp": {
+          "relative": 493.9567,
+          "absolute": "2025-10-26T05:38:40.680Z"
+        },
+        "end_timestamp": {
+          "relative": 494.2767,
+          "absolute": "2025-10-26T05:38:41Z"
+        }
+      },
+      {
+        "text": "2pm",
+        "start_timestamp": {
+          "relative": 494.2767,
+          "absolute": "2025-10-26T05:38:41Z"
+        },
+        "end_timestamp": {
+          "relative": 494.9167,
+          "absolute": "2025-10-26T05:38:41.640Z"
+        }
+      },
+      {
+        "text": "Sarah",
+        "start_timestamp": {
+          "relative": 495.50668,
+          "absolute": "2025-10-26T05:38:42.230Z"
+        },
+        "end_timestamp": {
+          "relative": 495.9467,
+          "absolute": "2025-10-26T05:38:42.670Z"
+        }
+      },
+      {
+        "text": "circulates",
+        "start_timestamp": {
+          "relative": 495.9467,
+          "absolute": "2025-10-26T05:38:42.670Z"
+        },
+        "end_timestamp": {
+          "relative": 496.5467,
+          "absolute": "2025-10-26T05:38:43.270Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 496.5467,
+          "absolute": "2025-10-26T05:38:43.270Z"
+        },
+        "end_timestamp": {
+          "relative": 496.7467,
+          "absolute": "2025-10-26T05:38:43.470Z"
+        }
+      },
+      {
+        "text": "draft",
+        "start_timestamp": {
+          "relative": 496.7467,
+          "absolute": "2025-10-26T05:38:43.470Z"
+        },
+        "end_timestamp": {
+          "relative": 497.2667,
+          "absolute": "2025-10-26T05:38:43.990Z"
+        }
+      },
+      {
+        "text": "press",
+        "start_timestamp": {
+          "relative": 497.2667,
+          "absolute": "2025-10-26T05:38:43.990Z"
+        },
+        "end_timestamp": {
+          "relative": 497.62668,
+          "absolute": "2025-10-26T05:38:44.350Z"
+        }
+      },
+      {
+        "text": "release",
+        "start_timestamp": {
+          "relative": 497.62668,
+          "absolute": "2025-10-26T05:38:44.350Z"
+        },
+        "end_timestamp": {
+          "relative": 497.9867,
+          "absolute": "2025-10-26T05:38:44.710Z"
+        }
+      },
+      {
+        "text": "by",
+        "start_timestamp": {
+          "relative": 497.9867,
+          "absolute": "2025-10-26T05:38:44.710Z"
+        },
+        "end_timestamp": {
+          "relative": 498.3067,
+          "absolute": "2025-10-26T05:38:45.030Z"
+        }
+      },
+      {
+        "text": "end",
+        "start_timestamp": {
+          "relative": 498.3067,
+          "absolute": "2025-10-26T05:38:45.030Z"
+        },
+        "end_timestamp": {
+          "relative": 498.50668,
+          "absolute": "2025-10-26T05:38:45.230Z"
+        }
+      },
+      {
+        "text": "of",
+        "start_timestamp": {
+          "relative": 498.50668,
+          "absolute": "2025-10-26T05:38:45.230Z"
+        },
+        "end_timestamp": {
+          "relative": 498.7067,
+          "absolute": "2025-10-26T05:38:45.430Z"
+        }
+      },
+      {
+        "text": "day",
+        "start_timestamp": {
+          "relative": 498.7067,
+          "absolute": "2025-10-26T05:38:45.430Z"
+        },
+        "end_timestamp": {
+          "relative": 498.9867,
+          "absolute": "2025-10-26T05:38:45.710Z"
+        }
+      },
+      {
+        "text": "Tuesday.",
+        "start_timestamp": {
+          "relative": 498.9867,
+          "absolute": "2025-10-26T05:38:45.710Z"
+        },
+        "end_timestamp": {
+          "relative": 499.34668,
+          "absolute": "2025-10-26T05:38:46.070Z"
+        }
+      },
+      {
+        "text": "We'll",
+        "start_timestamp": {
+          "relative": 500.06668,
+          "absolute": "2025-10-26T05:38:46.790Z"
+        },
+        "end_timestamp": {
+          "relative": 500.4267,
+          "absolute": "2025-10-26T05:38:47.150Z"
+        }
+      },
+      {
+        "text": "meet",
+        "start_timestamp": {
+          "relative": 500.4267,
+          "absolute": "2025-10-26T05:38:47.150Z"
+        },
+        "end_timestamp": {
+          "relative": 500.5867,
+          "absolute": "2025-10-26T05:38:47.310Z"
+        }
+      },
+      {
+        "text": "again",
+        "start_timestamp": {
+          "relative": 500.5867,
+          "absolute": "2025-10-26T05:38:47.310Z"
+        },
+        "end_timestamp": {
+          "relative": 500.8267,
+          "absolute": "2025-10-26T05:38:47.550Z"
+        }
+      },
+      {
+        "text": "on",
+        "start_timestamp": {
+          "relative": 500.8267,
+          "absolute": "2025-10-26T05:38:47.550Z"
+        },
+        "end_timestamp": {
+          "relative": 501.1067,
+          "absolute": "2025-10-26T05:38:47.830Z"
+        }
+      },
+      {
+        "text": "Friday",
+        "start_timestamp": {
+          "relative": 501.1067,
+          "absolute": "2025-10-26T05:38:47.830Z"
+        },
+        "end_timestamp": {
+          "relative": 501.4267,
+          "absolute": "2025-10-26T05:38:48.150Z"
+        }
+      },
+      {
+        "text": "at",
+        "start_timestamp": {
+          "relative": 501.4267,
+          "absolute": "2025-10-26T05:38:48.150Z"
+        },
+        "end_timestamp": {
+          "relative": 501.7067,
+          "absolute": "2025-10-26T05:38:48.430Z"
+        }
+      },
+      {
+        "text": "10am",
+        "start_timestamp": {
+          "relative": 501.7067,
+          "absolute": "2025-10-26T05:38:48.430Z"
+        },
+        "end_timestamp": {
+          "relative": 502.22668,
+          "absolute": "2025-10-26T05:38:48.950Z"
+        }
+      },
+      {
+        "text": "to",
+        "start_timestamp": {
+          "relative": 502.5467,
+          "absolute": "2025-10-26T05:38:49.270Z"
+        },
+        "end_timestamp": {
+          "relative": 502.8667,
+          "absolute": "2025-10-26T05:38:49.590Z"
+        }
+      },
+      {
+        "text": "review",
+        "start_timestamp": {
+          "relative": 502.8667,
+          "absolute": "2025-10-26T05:38:49.590Z"
+        },
+        "end_timestamp": {
+          "relative": 503.1467,
+          "absolute": "2025-10-26T05:38:49.870Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 503.1467,
+          "absolute": "2025-10-26T05:38:49.870Z"
+        },
+        "end_timestamp": {
+          "relative": 503.4267,
+          "absolute": "2025-10-26T05:38:50.150Z"
+        }
+      },
+      {
+        "text": "new",
+        "start_timestamp": {
+          "relative": 503.4267,
+          "absolute": "2025-10-26T05:38:50.150Z"
+        },
+        "end_timestamp": {
+          "relative": 503.62668,
+          "absolute": "2025-10-26T05:38:50.350Z"
+        }
+      },
+      {
+        "text": "deployment",
+        "start_timestamp": {
+          "relative": 503.62668,
+          "absolute": "2025-10-26T05:38:50.350Z"
+        },
+        "end_timestamp": {
+          "relative": 504.1467,
+          "absolute": "2025-10-26T05:38:50.870Z"
+        }
+      },
+      {
+        "text": "timeline",
+        "start_timestamp": {
+          "relative": 504.1467,
+          "absolute": "2025-10-26T05:38:50.870Z"
+        },
+        "end_timestamp": {
+          "relative": 504.62668,
+          "absolute": "2025-10-26T05:38:51.350Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 504.62668,
+          "absolute": "2025-10-26T05:38:51.350Z"
+        },
+        "end_timestamp": {
+          "relative": 504.8267,
+          "absolute": "2025-10-26T05:38:51.550Z"
+        }
+      },
+      {
+        "text": "the",
+        "start_timestamp": {
+          "relative": 504.8267,
+          "absolute": "2025-10-26T05:38:51.550Z"
+        },
+        "end_timestamp": {
+          "relative": 504.9867,
+          "absolute": "2025-10-26T05:38:51.710Z"
+        }
+      },
+      {
+        "text": "marketing",
+        "start_timestamp": {
+          "relative": 504.9867,
+          "absolute": "2025-10-26T05:38:51.710Z"
+        },
+        "end_timestamp": {
+          "relative": 505.50668,
+          "absolute": "2025-10-26T05:38:52.230Z"
+        }
+      },
+      {
+        "text": "assets.",
+        "start_timestamp": {
+          "relative": 505.50668,
+          "absolute": "2025-10-26T05:38:52.230Z"
+        },
+        "end_timestamp": {
+          "relative": 505.9867,
+          "absolute": "2025-10-26T05:38:52.710Z"
+        }
+      },
+      {
+        "text": "Thanks,",
+        "start_timestamp": {
+          "relative": 507.0267,
+          "absolute": "2025-10-26T05:38:53.750Z"
+        },
+        "end_timestamp": {
+          "relative": 507.4267,
+          "absolute": "2025-10-26T05:38:54.150Z"
+        }
+      },
+      {
+        "text": "team.",
+        "start_timestamp": {
+          "relative": 507.4267,
+          "absolute": "2025-10-26T05:38:54.150Z"
+        },
+        "end_timestamp": {
+          "relative": 507.7467,
+          "absolute": "2025-10-26T05:38:54.470Z"
+        }
+      },
+      {
+        "text": "Good",
+        "start_timestamp": {
+          "relative": 507.90668,
+          "absolute": "2025-10-26T05:38:54.630Z"
+        },
+        "end_timestamp": {
+          "relative": 508.22668,
+          "absolute": "2025-10-26T05:38:54.950Z"
+        }
+      },
+      {
+        "text": "work.",
+        "start_timestamp": {
+          "relative": 508.22668,
+          "absolute": "2025-10-26T05:38:54.950Z"
+        },
+        "end_timestamp": {
+          "relative": 508.5467,
+          "absolute": "2025-10-26T05:38:55.270Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 200,
+      "name": "Charlie Mike V",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": "xbiD5u-u665uOIz-eJmCAQKDgI9A-3WCKuB_F22OpyQ="
+        }
+      },
+      "is_host": false,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Thank",
+        "start_timestamp": {
+          "relative": 514.54663,
+          "absolute": "2025-10-26T05:39:01.270Z"
+        },
+        "end_timestamp": {
+          "relative": 514.9067,
+          "absolute": "2025-10-26T05:39:01.630Z"
+        }
+      },
+      {
+        "text": "you,",
+        "start_timestamp": {
+          "relative": 514.9067,
+          "absolute": "2025-10-26T05:39:01.630Z"
+        },
+        "end_timestamp": {
+          "relative": 515.1067,
+          "absolute": "2025-10-26T05:39:01.830Z"
+        }
+      },
+      {
+        "text": "everyone",
+        "start_timestamp": {
+          "relative": 515.1067,
+          "absolute": "2025-10-26T05:39:01.830Z"
+        },
+        "end_timestamp": {
+          "relative": 515.42664,
+          "absolute": "2025-10-26T05:39:02.150Z"
+        }
+      },
+      {
+        "text": "and",
+        "start_timestamp": {
+          "relative": 515.50665,
+          "absolute": "2025-10-26T05:39:02.230Z"
+        },
+        "end_timestamp": {
+          "relative": 515.7867,
+          "absolute": "2025-10-26T05:39:02.510Z"
+        }
+      },
+      {
+        "text": "goodbye.",
+        "start_timestamp": {
+          "relative": 515.7867,
+          "absolute": "2025-10-26T05:39:02.510Z"
+        },
+        "end_timestamp": {
+          "relative": 516.38666,
+          "absolute": "2025-10-26T05:39:03.110Z"
+        }
+      }
+    ]
+  },
+  {
+    "participant": {
+      "id": 300,
+      "name": "David",
+      "extra_data": {
+        "google_meet": {
+          "static_participant_id": null
+        }
+      },
+      "is_host": false,
+      "platform": "unknown",
+      "email": null
+    },
+    "words": [
+      {
+        "text": "Thank",
+        "start_timestamp": {
+          "relative": 519.9067,
+          "absolute": "2025-10-26T05:39:06.630Z"
+        },
+        "end_timestamp": {
+          "relative": 520.26666,
+          "absolute": "2025-10-26T05:39:06.990Z"
+        }
+      },
+      {
+        "text": "you,",
+        "start_timestamp": {
+          "relative": 520.26666,
+          "absolute": "2025-10-26T05:39:06.990Z"
+        },
+        "end_timestamp": {
+          "relative": 520.4667,
+          "absolute": "2025-10-26T05:39:07.190Z"
+        }
+      },
+      {
+        "text": "everyone.",
+        "start_timestamp": {
+          "relative": 520.4667,
+          "absolute": "2025-10-26T05:39:07.190Z"
+        },
+        "end_timestamp": {
+          "relative": 520.7867,
+          "absolute": "2025-10-26T05:39:07.510Z"
+        }
+      },
+      {
+        "text": "Have",
+        "start_timestamp": {
+          "relative": 521.18665,
+          "absolute": "2025-10-26T05:39:07.910Z"
+        },
+        "end_timestamp": {
+          "relative": 521.4667,
+          "absolute": "2025-10-26T05:39:08.190Z"
+        }
+      },
+      {
+        "text": "a",
+        "start_timestamp": {
+          "relative": 521.4667,
+          "absolute": "2025-10-26T05:39:08.190Z"
+        },
+        "end_timestamp": {
+          "relative": 521.5867,
+          "absolute": "2025-10-26T05:39:08.310Z"
+        }
+      },
+      {
+        "text": "nice",
+        "start_timestamp": {
+          "relative": 521.5867,
+          "absolute": "2025-10-26T05:39:08.310Z"
+        },
+        "end_timestamp": {
+          "relative": 521.86664,
+          "absolute": "2025-10-26T05:39:08.590Z"
+        }
+      },
+      {
+        "text": "day.",
+        "start_timestamp": {
+          "relative": 521.86664,
+          "absolute": "2025-10-26T05:39:08.590Z"
+        },
+        "end_timestamp": {
+          "relative": 522.2267,
+          "absolute": "2025-10-26T05:39:08.950Z"
+        }
+      }
+    ]
+  }
+]

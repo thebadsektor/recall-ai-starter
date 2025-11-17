@@ -40,14 +40,6 @@ def get_bot_status(bot_id):
         raise Exception("Pam's line is unreachable. Failed to get bot status")
     return response.json()
 
-def get_transcript_url(bot_id):
-    url = f"{BASE_URL}/bot/{bot_id}/recording"
-    headers = {"Authorization": f"Token {RECALL_API_KEY}"}
-    response = requests.get(url, headers=headers)
-    if response.status_code != 200:
-        raise Exception("Pam's binder cannot be accessed! Failed to get transcript")
-    return response.json().get("transcript", {}).get("url")
-
 def main():
     # Ask user for meeting URL
     meeting_url = input("Enter Google Meet link: ").strip()
