@@ -1,5 +1,7 @@
 import os
+import sys
 import json
+import shutil
 import requests
 from dotenv import load_dotenv
 
@@ -7,6 +9,33 @@ load_dotenv()
 
 API_KEY = os.getenv("RECALL_API_KEY")
 BASE_URL = "https://us-west-2.recall.ai/api/v1"
+
+def download_with_progress(url, label="Downloading"):
+    response = requests.get(url, stream=True)
+    response.raise_for_status()
+    total = int(response.headers.get("content-length", 0))
+    data = bytearray()
+    downloaded = 0
+    bar_width = shutil.get_terminal_size().columns - 40
+
+    for chunk in response.iter_content(chunk_size=8192):
+        data.extend(chunk)
+        downloaded += len(chunk)
+        if total > 0:
+            pct = downloaded / total
+            filled = int(bar_width * pct)
+            bar = "█" * filled + "░" * (bar_width - filled)
+            mb = downloaded / (1024 * 1024)
+            total_mb = total / (1024 * 1024)
+            sys.stdout.write(f"\r{label}: [{bar}] {mb:.1f}/{total_mb:.1f} MB")
+        else:
+            mb = downloaded / (1024 * 1024)
+            sys.stdout.write(f"\r{label}: {mb:.1f} MB downloaded")
+        sys.stdout.flush()
+
+    print()  # newline after progress bar
+    return bytes(data)
+
 
 def fetch_transcript_from_bot(bot_id: str):
     headers = {
@@ -43,8 +72,20 @@ def fetch_transcript_from_bot(bot_id: str):
         raise ValueError("❌ No transcript found in bot recordings.")
 
     print(f"✅ Found Transcript ID: {transcript_id}")
+    if video_download_url:
+        print("✅ Video recording found")
+    else:
+        print("⚠️ No video recording found for this bot.")
 
-    # Step 3: Fetch transcript metadata
+    # Step 3: Check if folder exists before downloading
+    folder = os.path.join("data", bot_id)
+    if os.path.exists(folder):
+        overwrite = input(f"⚠️ Folder '{folder}' already exists. Overwrite? (y/n): ").strip().lower()
+        if overwrite != "y":
+            print("❌ Cancelled. No files were overwritten.")
+            return
+
+    # Step 4: Fetch transcript metadata
     transcript_url = f"{BASE_URL}/transcript/{transcript_id}/"
     transcript_response = requests.get(transcript_url, headers=headers)
     transcript_response.raise_for_status()
@@ -54,36 +95,19 @@ def fetch_transcript_from_bot(bot_id: str):
     if not download_url:
         raise ValueError("❌ No download URL found — transcript may not be ready yet.")
 
-    # Step 4: Fetch actual transcript JSON from the download URL
-    print("Downloading actual transcript data...")
-    transcript_data_response = requests.get(download_url)
-    transcript_data_response.raise_for_status()
-    transcript_data = transcript_data_response.json()
+    # Step 5: Download transcript and video
+    transcript_raw = download_with_progress(download_url, "Transcript")
+    transcript_data = json.loads(transcript_raw)
 
-    # Step 5: Fetch video recording
     video_data = None
     if video_download_url:
-        print("Downloading video recording...")
-        video_data_response = requests.get(video_download_url, stream=True)
-        video_data_response.raise_for_status()
-        video_data = video_data_response.content
-        print(f"✅ Video downloaded ({len(video_data) / (1024 * 1024):.1f} MB)")
-    else:
-        print("⚠️ No video recording found for this bot.")
+        video_data = download_with_progress(video_download_url, "Video")
 
-    # Step 6: Save files locally in a folder named after the bot ID
-    folder = bot_id
-    if os.path.exists(folder):
-        overwrite = input(f"⚠️ Folder '{folder}' already exists. Overwrite? (y/n): ").strip().lower()
-        if overwrite != "y":
-            print("❌ Cancelled. No files were overwritten.")
-            return
-
+    # Step 6: Save files locally
     os.makedirs(folder, exist_ok=True)
     filepath = os.path.join(folder, "transcript.json")
     with open(filepath, "w", encoding="utf-8") as f:
         json.dump(transcript_data, f, ensure_ascii=False, indent=2)
-
     print(f"✅ Transcript saved to {filepath}")
 
     if video_data:
