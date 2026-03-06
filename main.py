@@ -11,12 +11,12 @@ RECALL_REGION = os.getenv("RECALL_REGION", "us-west-2")
 BASE_URL = f"https://{RECALL_REGION}.recall.ai/api/v1"
 
 def create_bot(meeting_url):
-    print("Booking Pam (Meeting Bot) for the meeting....")
+    print("Booking GeraBot (Meeting Bot) for the meeting....")
     url = f"{BASE_URL}/bot"
     headers = {"Authorization": f"Token {RECALL_API_KEY}"}
     payload = {
         "meeting_url": meeting_url,
-        "bot_name": "Pam (Meeting Bot)",
+        "bot_name": "GeraBot (Meeting Bot)",
         "recording_config": {
             "transcript": {
                 "provider": {
@@ -29,7 +29,7 @@ def create_bot(meeting_url):
     }
     response = requests.post(url, json=payload, headers=headers)
     if response.status_code != 201:
-        raise Exception(f"Pam cannot join the meeting. Please check the following (this is worse than a typo): {response.text}")
+        raise Exception(f"GeraBot cannot join the meeting. Please check the following (this is worse than a typo): {response.text}")
     return response.json()
 
 def get_bot_status(bot_id):
@@ -37,7 +37,7 @@ def get_bot_status(bot_id):
     headers = {"Authorization": f"Token {RECALL_API_KEY}"}
     response = requests.get(url, headers=headers)
     if response.status_code != 200:
-        raise Exception("Pam's line is unreachable. Failed to get bot status")
+        raise Exception("GeraBot's line is unreachable. Failed to get bot status")
     return response.json()
 
 def get_transcript_url(bot_id):
@@ -45,7 +45,7 @@ def get_transcript_url(bot_id):
     headers = {"Authorization": f"Token {RECALL_API_KEY}"}
     response = requests.get(url, headers=headers)
     if response.status_code != 200:
-        raise Exception("Pam's binder cannot be accessed! Failed to get transcript")
+        raise Exception("GeraBot's binder cannot be accessed! Failed to get transcript")
     return response.json().get("transcript", {}).get("url")
 
 def main():
@@ -63,7 +63,7 @@ def main():
         bot_id = bot["id"]
         print(f"✅ Bot created successfully!")
         print(f"Bot ID: {bot_id}\n")
-        print("Waiting for Pam to join the meeting...\n")
+        print("Waiting for GeraBot to join the meeting...\n")
 
         # Poll for meeting completion
         for attempt in range(24):  # ~2 minutes
@@ -77,13 +77,13 @@ def main():
             print(f"[{(attempt + 1) * 5}s] Bot status: {code}")
 
             if code == "done":
-                print("\n✅ Pam has completed the call.\n")
+                print("\n✅ GeraBot has completed the call.\n")
                 break
             elif code == "fatal":
-                print("❌ Pam is not at her desk! Bot encountered a fatal error.")
+                print("❌ GeraBot is not at her desk! Bot encountered a fatal error.")
                 return
             elif code == "joining_call":
-                print("ℹ️ Knock! Knock! - Please let Pam in the meeting.")
+                print("ℹ️ Knock! Knock! - Please let GeraBot in the meeting.")
             
             time.sleep(5)
 
