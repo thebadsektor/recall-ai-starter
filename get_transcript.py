@@ -27,10 +27,16 @@ def fetch_transcript_from_bot(bot_id: str):
         raise ValueError("❌ No recordings found for this bot.")
 
     transcript_id = None
+    video_download_url = None
     for rec in recordings:
-        transcript_info = rec.get("media_shortcuts", {}).get("transcript")
+        shortcuts = rec.get("media_shortcuts", {})
+        transcript_info = shortcuts.get("transcript")
         if transcript_info and "id" in transcript_info:
             transcript_id = transcript_info["id"]
+        video_info = shortcuts.get("video_mixed")
+        if video_info:
+            video_download_url = video_info.get("data", {}).get("download_url")
+        if transcript_id:
             break
 
     if not transcript_id:
@@ -54,7 +60,18 @@ def fetch_transcript_from_bot(bot_id: str):
     transcript_data_response.raise_for_status()
     transcript_data = transcript_data_response.json()
 
-    # Step 5: Save transcript JSON locally in a folder named after the bot ID
+    # Step 5: Fetch video recording
+    video_data = None
+    if video_download_url:
+        print("Downloading video recording...")
+        video_data_response = requests.get(video_download_url, stream=True)
+        video_data_response.raise_for_status()
+        video_data = video_data_response.content
+        print(f"✅ Video downloaded ({len(video_data) / (1024 * 1024):.1f} MB)")
+    else:
+        print("⚠️ No video recording found for this bot.")
+
+    # Step 6: Save files locally in a folder named after the bot ID
     folder = bot_id
     if os.path.exists(folder):
         overwrite = input(f"⚠️ Folder '{folder}' already exists. Overwrite? (y/n): ").strip().lower()
@@ -67,7 +84,13 @@ def fetch_transcript_from_bot(bot_id: str):
     with open(filepath, "w", encoding="utf-8") as f:
         json.dump(transcript_data, f, ensure_ascii=False, indent=2)
 
-    print(f"✅ Full transcript saved to {filepath}")
+    print(f"✅ Transcript saved to {filepath}")
+
+    if video_data:
+        video_path = os.path.join(folder, "recording.mp4")
+        with open(video_path, "wb") as f:
+            f.write(video_data)
+        print(f"✅ Video saved to {video_path}")
 
 
 if __name__ == "__main__":
