@@ -54,12 +54,20 @@ def fetch_transcript_from_bot(bot_id: str):
     transcript_data_response.raise_for_status()
     transcript_data = transcript_data_response.json()
 
-    # Step 5: Save transcript JSON locally
-    filename = f"transcript_{bot_id}.json"
-    with open(filename, "w", encoding="utf-8") as f:
+    # Step 5: Save transcript JSON locally in a folder named after the bot ID
+    folder = bot_id
+    if os.path.exists(folder):
+        overwrite = input(f"⚠️ Folder '{folder}' already exists. Overwrite? (y/n): ").strip().lower()
+        if overwrite != "y":
+            print("❌ Cancelled. No files were overwritten.")
+            return
+
+    os.makedirs(folder, exist_ok=True)
+    filepath = os.path.join(folder, "transcript.json")
+    with open(filepath, "w", encoding="utf-8") as f:
         json.dump(transcript_data, f, ensure_ascii=False, indent=2)
 
-    print(f"✅ Full transcript saved to {filename}")
+    print(f"✅ Full transcript saved to {filepath}")
 
 
 if __name__ == "__main__":
